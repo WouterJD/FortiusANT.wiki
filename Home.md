@@ -139,7 +139,7 @@ FortiusAnt.py -g -s     FortiusANT is started with user-interface
 
 
 # User interface
-After starting FortiusANT, you will see a user-interface with three buttons:
+After starting FortiusANT, you will see a user-interface with four buttons:
 - Locate HW
 - Runoff
 - Start
