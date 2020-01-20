@@ -127,6 +127,12 @@ FortiusAnt.py -g -s     FortiusANT is started with user-interface
 ## Values
     BICYLE              Is the tyre circumference, the chain-ring and cassette of your bike
     DEBUG               Is a binary flag list what to write to the logfile, 0=nothing, 127=everything
+                        No              = 0x00      # 0
+                        Application     = 0x01      # 1
+                        Function        = 0x02      # 2
+                        antDongle       = 0x04      # 4
+                        usbTrainer      = 0x08      # 8
+                        Print           = 0x10      # 16
     FTP                 Your functional threshold power
     FACTOR              Correction factor 0.9 ... 1.10
     RESISTANCE          The upper and lower ftp for resistance mode.
