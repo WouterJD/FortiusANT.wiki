@@ -1,9 +1,7 @@
-
-
+Zwift (or similar Cycling Training Programs, CTP's) send commands to the Fitness Equipment (FE) as percentual slope. The FE must convert this to a resistance and FortiusANt does that, using a powercurve.
 To understand the following, read [the basic formula's](https://github.com/WouterJD/FortiusANT/wiki#resistance) first.
 
-The FortiusANT powercurve
-----
+# The FortiusANT powercurve
 FortiusANT uses a power curve that works with two reference points:
 - When riding +20% (uphill=heavy), we assume a cadence of 50/minute and an applied power of 1.5 fte.
 - When riding -20% (downhill = light), we assume a cadence of 100/minute and an applied power of 1 fte.
@@ -26,8 +24,7 @@ If you look at this powercurve you find the two reference points:
 
 If the requested rade=0% and you ride with a cadence of 75 the required power would be 300Watt.
 
-The FortiusANT command line parameters
----
+# The FortiusANT command line parameters
 To be able to calculate the powercurve the following inputs are required:
 
 - ftp; the functional threshold power of the rider
@@ -39,8 +36,7 @@ To be able to calculate the powercurve the following inputs are required:
 FortiusANT accepts these inputs on the command line:
 -b 2.096,50/34,15/25 -f 200 -r 150/100
 
-A simple example with a fixed gear bike
----
+# A simple example with a fixed gear bike
 Let's start with a simple example: -b 2.096,50/50,15/15 -f 200 -r 150/100
 Which means we are riding a single-speed bicycle
 
@@ -52,16 +48,14 @@ The Resistance is fixed and hence the power varies with the cadence.
 
 Note that, if your bicycle is not a fixy really but has a 11-35 cassette, you can also vary the required power by changing gears.
 
-An example with a compact and real cassette
----
+# An example with a compact and real cassette
 You could also define: -b 2.096,50/34,15/25 -f 200 -r 150/100, having a compact with a real cassette.
 
 Required powers and resistance are equal to the example above, but now gear-changing is **required** to be able to achieve the required targets.
 
-Conclusion and request for feedback
----
+# Conclusion
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
 Tip 1: define -b and -f according to reality
 Tip 2: start with a "fixy" to see what happens to Zwift without changing gears
 Tip 3: experiment with -r to see what happens when the powercurve is tilted
-Post your experiences; I'm curious what all happens.
+Post your experiences as issues; I'm curious what all happens.
