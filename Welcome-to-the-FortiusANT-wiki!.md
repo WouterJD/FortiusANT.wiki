@@ -94,7 +94,8 @@ download libusb-win32-devel-filter:
 	(or easier, use Zadig to install libusb driver)
 
 
-# USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g]
+# Command line
+USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g]
                      [-m] [-n] [-p FACTOR] [-r RESISTANCE] [-s]
 
 Program to broadcast data from USB Tacx Fortius trainer, and to receive
