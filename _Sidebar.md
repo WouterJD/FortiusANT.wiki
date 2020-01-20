@@ -3,4 +3,4 @@ Table of contents
 FAQ
 * [The FortiusANT's powercurve](https://github.com/WouterJD/FortiusANT/wiki/The-FortiusANT's-powercurve)
 * [Average speed in Trainer Road](https://github.com/WouterJD/FortiusANT/wiki/Average-speed-in-Trainer-Road)
-* [Zwift speed does not match Garmin]https://github.com/WouterJD/FortiusANT/wiki/Zwift-speed-does-not-match-Garmin)
+* [Zwift speed does not match Garmin](https://github.com/WouterJD/FortiusANT/wiki/Zwift-speed-does-not-match-Garmin)
