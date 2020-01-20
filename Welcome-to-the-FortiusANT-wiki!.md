@@ -1,6 +1,4 @@
-Welcome to the FortiusANT wiki!
-
-# OVERVIEW
+# Overview
 FortiusANT enables a usb-connected Tacx trainer to communicate with TrainerRoad or Zwift through ANT.
 
 FortiusANT is running on the computer where the trainer is connected and broadcasts the ANT+ signal, using a dongle, to another computer or tablet. You might also run TrainerRoad or Zwift on the same computer and then two ANT+ dongles on the same computer are required.
@@ -8,12 +6,12 @@ FortiusANT is running on the computer where the trainer is connected and broadca
 Fortius ANT is a python-program, developed on Windows 7-64, for Tacx Fortius.
 Of course it may run on other environments, feed-back is highly appreciated.
 
-# THANKS
+# Thanks
 FortiusANT is based upon the methods and architecture from 'antifier' (https://github.com/john-38787364/antifier)
 and uses the interface description from 'totalreverse' (https://github.com/totalreverse/ttyT1941)
 and without their work, FortiusANT would not have existed.
 
-# DESCRIPTION
+# Description
 TrainerRoad or Zwift (CTP=Cycling Training Programs) send commands to the Tacx Fortius (FE=Fitness Equipment) through ANT.
 There are two modes: Power- or Ergo-mode and Resistance- or Slope-mode.
 
@@ -56,7 +54,7 @@ The required power is lineair with the speed of the wheel and is influenced by c
 
 Just start with zwift and then customize the behaviour to your needs as described in next section.
 
-# CUSTOMIZATION
+# Customization
 For power-mode, no customizations are required. The CTP requires a power and the trainer is set to the corresponding resistance.
 If you experience a too high resistance on your trainer, compared to your experience, you may use the -f powerfactor to adjust. -f 0.90 reduces force with 10% and -f 1.1 adds 10%.
 
@@ -65,12 +63,12 @@ For resistance-mode, you can customize the behaviour to your needs.
 - specify your bike parameters: tyre circumference, chainring (front) and cassette (rear)
 - specify the power-level you like. Default is 150/100; you could chose for 200/75.
 
-# REQUIREMENTS
+# Requirements
 - Windows or Linux PC
 - ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1009 or 0fcf:1008 should work
 - Tacx Fortius trainer. So far tested with 1932 and 1942 head unit
 
-# INSTALLATION
+# Installation
 ## Linux: (Root required)
 ** to be supplied, since I have no linux environment to test
 
@@ -133,7 +131,7 @@ FortiusAnt.py -g -s     FortiusANT is started with user-interface
     RESISTANCE          The upper and lower ftp for resistance mode.
 
 
-# USER INTERFACE
+# User interface
 After starting FortiusANT, you will see a user-interface with three buttons:
 - Locate HW
 - Runoff
