@@ -17,13 +17,13 @@ There are two modes: Power- or Ergo-mode and Resistance- or Slope-mode.
 
 ## Resistance
 It is important to understand that an FE only knows 'resistance' which is the torque to turn the braking axle.
-From physics we know that power (Watt) = torque (Nm) * speed (km/hr).
+From physics we know that **power (Watt) = torque (Nm) * speed (km/hr)**.
 For a given resistance, the power required is lineair with the speed (=cadence), provided you do not change gears.
 Also, for a given resistance and cadence, the power required is lineair with the gear-ratio.
 
 ## Power- or Ergo-mode
 In Powermode the CTP sends the required power to the FE and regardless gear or cadence, the requested power is constant.
-FortiusANT calculates the resistance as power/speed (with some constants applied).
+FortiusANT calculates the **resistance = power/speed** (with some constants applied).
 Note that, if you change gears and/or cadence, the required power will remain equal because the resistance is adjusted.
 
 ## Resistance mode
