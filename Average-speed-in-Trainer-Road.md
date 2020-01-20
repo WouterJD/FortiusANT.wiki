@@ -5,11 +5,11 @@ Study [The FortiusANT's powercurve](https://github.com/WouterJD/FortiusANT/wiki/
 
 Let's review the two athlete's
 ---
-Imagine that TrainerRoad requires to ride with a Power of 200Watt, you have the same bike and the same trainer and have selected the same gear-ratio.
+Imagine that TrainerRoad requires to ride with a Power of 200Watt, the two riders have the same bike and the same trainer and have selected the same gear-ratio.
 
-If you chose to ride with 50 rpm, your speed will be low and the trainer will increase the resistance so that the required power of 200Watt is realized.
+If Jerome choses to ride with 50 rpm, his speed will be low and the trainer will increase the resistance so that the required power of 200Watt is realized.
 
-If your friend rides at 100 rpm, his speed will be higher than yours and the trainer will decrease the resistance so that the required power of 200Watt is realized.
+If his friend rides at 100 rpm, his speed will be higher than yours and the trainer will decrease the resistance so that the required power of 200Watt is realized.
 
 Note that power = resistance * speed!
 
