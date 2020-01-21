@@ -53,6 +53,9 @@ You could also define: -b 2.096,50/34,15/25 -f 200 -r 150/100, having a compact 
 
 Required powers and resistance are equal to the example above, but now gear-changing is **required** to be able to achieve the required targets.
 
+## Try it yourself
+Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/blob/master/FortiusANT%20-%20Powercurve.xlsm) and experiment with the powercurve interactively!
+
 ## Conclusion
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
 Tip 1: define -b and -f according to reality
