@@ -102,27 +102,37 @@ Program to broadcast data from USB Tacx Fortius trainer, and to receive
 resistance data for the trainer
 
 ## optional arguments:
-'-h,                   Show this help message and exit
-'-a,                   Automatically start
-'-b BICYCLE,           Bicycle definition, default=2.096,50/34,15/25
-'-d DEBUG,             Show debugging data
-'-f FTP, 		FTP of the rider, default=200
-'-g,                   Run with graphical user interface
-'-m,                   Run manual (ignore target from usbDongle)
-'-n,                   Do not calibrate before start
-'-p FACTOR,            Adjust target Power by multiplying by this factor
-'-r RESISTANCE,        FTP percentages for resistance mode, default=150/100
-'-s,                   Simulated trainer to test ANT+ connectivity
+-h,                   Show this help message and exit
+
+-a,                   Automatically start
+
+-b BICYCLE,           Bicycle definition, default=2.096,50/34,15/25
+
+-d DEBUG,             Show debugging data
+
+-f FTP, 		FTP of the rider, default=200
+
+-g,                   Run with graphical user interface
+
+-m,                   Run manual (ignore target from usbDongle)
+
+-n,                   Do not calibrate before start
+
+-p FACTOR,            Adjust target Power by multiplying by this factor
+
+-r RESISTANCE,        FTP percentages for resistance mode, default=150/100
+
+-s,                   Simulated trainer to test ANT+ connectivity
 
 ## Examples:
-FortiusAnt.py           FortiusANT is started without user-interface, -a is assumed
-FortiusAnt.py -g -a     FortiusANT is started with user-interface and starts automatically
-FortiusAnt.py -g -m     FortiusANT is started with user-interface
-                            No CTP is required, power can be set using the console
-                            Although intended for interface testing, you could do a manual ride this way
-FortiusAnt.py -g -s     FortiusANT is started with user-interface
-                            No FE is required, automatic response to CTP is generated
-                            This is intended for interface testing
+FortiusAnt.py           FortiusANT is started without user-interface, -a is assumed.<br>
+FortiusAnt.py -g -a     FortiusANT is started with user-interface and starts automatically.<br>
+FortiusAnt.py -g -m     FortiusANT is started with user-interface.<br>
+                            No CTP is required, power can be set using the console.<br>
+                            Although intended for interface testing, you could do a manual ride this way.<br>
+FortiusAnt.py -g -s     FortiusANT is started with user-interface.<br>
+                            No FE is required, automatic response to CTP is generated.<br>
+                            This is intended for interface testing.
 
 ## Values
     BICYLE              Is the tyre circumference, the chain-ring and cassette of your bike
