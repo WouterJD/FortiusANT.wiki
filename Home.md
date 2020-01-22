@@ -126,7 +126,8 @@ resistance data for the trainer
 
 ## Values
     BICYLE              Is the tyre circumference, the chain-ring and cassette of your bike
-    DEBUG               Is a binary flag list what to write to the logfile, 0=nothing, 127=everything
+    DEBUG               Is a binary flag list what to write to the logfile,
+                            0=nothing, 127=everything
                         No              = 0x00      # 0
                         Application     = 0x01      # 1
                         Function        = 0x02      # 2
