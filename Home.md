@@ -115,14 +115,14 @@ resistance data for the trainer
 -s,                   Simulated trainer to test ANT+ connectivity
 
 ## Examples:
-`FortiusAnt.py           FortiusANT is started without user-interface, -a is assumed.<br>`
-`FortiusAnt.py -g -a     FortiusANT is started with user-interface and starts automatically.<br>`
-`FortiusAnt.py -g -m     FortiusANT is started with user-interface.<br>`
-                            `No CTP is required, power can be set using the console.<br>`
-                            `Although intended for interface testing, you could do a manual ride this way.<br>`
-`FortiusAnt.py -g -s     FortiusANT is started with user-interface.<br>`
-                            `No FE is required, automatic response to CTP is generated.<br>`
-                            `This is intended for interface testing.`
+    FortiusAnt.py           FortiusANT is started without user-interface, -a is assumed.<br>
+    FortiusAnt.py -g -a     FortiusANT is started with user-interface and starts automatically.<br>
+    FortiusAnt.py -g -m     FortiusANT is started with user-interface.<br>
+                                No CTP is required, power can be set using the console.<br>
+                            Although intended for interface testing, you could do a manual ride this way.<br>
+    FortiusAnt.py -g -s     FortiusANT is started with user-interface.<br>
+                                No FE is required, automatic response to CTP is generated.<br>
+                                This is intended for interface testing.
 
 ## Values
     BICYLE              Is the tyre circumference, the chain-ring and cassette of your bike
