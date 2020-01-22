@@ -106,7 +106,7 @@ resistance data for the trainer
     -a,                   Automatically start
     -b BICYCLE,           Bicycle definition, default=2.096,50/34,15/25
     -d DEBUG,             Show debugging data
-    -f FTP, 		FTP of the rider, default=200
+    -f FTP, 	          FTP of the rider, default=200
     -g,                   Run with graphical user interface
     -m,                   Run manual (ignore target from usbDongle)
     -n,                   Do not calibrate before start
