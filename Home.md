@@ -102,17 +102,17 @@ Program to broadcast data from USB Tacx Fortius trainer, and to receive
 resistance data for the trainer
 
 ## optional arguments:
-`  -h,                   Show this help message and exit`
-  `-a,                   Automatically start`
-  `-b BICYCLE,           Bicycle definition, default=2.096,50/34,15/25`
-  `-d DEBUG,             Show debugging data`
-  `-f FTP, 		FTP of the rider, default=200`
-  `-g,                   Run with graphical user interface`
-  `-m,                   Run manual (ignore target from usbDongle)`
-  `-n,                   Do not calibrate before start`
-  `-p FACTOR,            Adjust target Power by multiplying by this factor`
-  `-r RESISTANCE,        FTP percentages for resistance mode, default=150/100`
-  `-s,                   Simulated trainer to test ANT+ connectivity`
+'-h,                   Show this help message and exit
+'-a,                   Automatically start
+'-b BICYCLE,           Bicycle definition, default=2.096,50/34,15/25
+'-d DEBUG,             Show debugging data
+'-f FTP, 		FTP of the rider, default=200
+'-g,                   Run with graphical user interface
+'-m,                   Run manual (ignore target from usbDongle)
+'-n,                   Do not calibrate before start
+'-p FACTOR,            Adjust target Power by multiplying by this factor
+'-r RESISTANCE,        FTP percentages for resistance mode, default=150/100
+'-s,                   Simulated trainer to test ANT+ connectivity
 
 ## Examples:
 FortiusAnt.py           FortiusANT is started without user-interface, -a is assumed
