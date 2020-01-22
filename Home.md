@@ -119,7 +119,8 @@ resistance data for the trainer
     FortiusAnt.py -g -a     FortiusANT is started with user-interface and starts automatically
     FortiusAnt.py -g -m     FortiusANT is started with user-interface
                             No CTP is required, power can be set using the console
-                            Although intended for interface testing, you could do a manual ride this way
+                            Although intended for interface testing, you could do a manual
+                            ride this way
     FortiusAnt.py -g -s     FortiusANT is started with user-interface
                             No FE is required, automatic response to CTP is generated
                             This is intended for interface testing
