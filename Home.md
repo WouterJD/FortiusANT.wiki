@@ -109,7 +109,7 @@ resistance data for the trainer
     -f FTP,               FTP of the rider, default=200
     -g,                   Run with graphical user interface
     -m,                   Run manual power (ignore target from usbDongle)
-    -M,                   Run manual slope (ignore target from usbDongle)
+    -M,                   Run manual grade (ignore target from usbDongle)
     -n,                   Do not calibrate before start
     -p FACTOR,            Adjust target Power by multiplying by this factor
     -r RESISTANCE,        FTP percentages for resistance mode, default=150/100
