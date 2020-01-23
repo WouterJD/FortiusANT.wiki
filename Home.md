@@ -96,7 +96,7 @@ download libusb-win32-devel-filter:
 
 # Command line
 USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g]
-                     [-m] [-n] [-p FACTOR] [-r RESISTANCE] [-s]
+                     [-m] [-M] [-n] [-p FACTOR] [-r RESISTANCE] [-s]
 
 Program to broadcast data from USB Tacx Fortius trainer, and to receive
 resistance data for the trainer
@@ -108,7 +108,8 @@ resistance data for the trainer
     -d DEBUG,             Show debugging data
     -f FTP,               FTP of the rider, default=200
     -g,                   Run with graphical user interface
-    -m,                   Run manual (ignore target from usbDongle)
+    -m,                   Run manual power (ignore target from usbDongle)
+    -M,                   Run manual slope (ignore target from usbDongle)
     -n,                   Do not calibrate before start
     -p FACTOR,            Adjust target Power by multiplying by this factor
     -r RESISTANCE,        FTP percentages for resistance mode, default=150/100
