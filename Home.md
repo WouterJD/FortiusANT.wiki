@@ -72,14 +72,7 @@ For resistance-mode, you can customize the behaviour to your needs.
 ## Linux: (Root required)
 ** to be supplied, since I have no linux environment to test
 
-To ensure access to the usb device (Thanks to [AntBridge](https://github.com/pepelkod/AntBridge)):
-Remove usb-serial-simple.ko and usbserial.ko.
-These drivers will grab the dynastream usb device denying access to it from our application.
->     LOC=/lib/modules/uname -r/kernel/drivers/usb/serial/
->     sudo mv $LOC/usb-serial-simple.ko ~/Documents
->     sudo mv $LOC/usbserial.ko ~/Documents
->     You may also need to rmmod the modules from running.
->     sudo rmmod usb_serial_simple usbserial
+Refer to [AntBridge](https://github.com/pepelkod/AntBridge)) installation instructions for hints.
 
 ## Windows:
 You will need to reinstall your trainer as a libusb-win32 device:
