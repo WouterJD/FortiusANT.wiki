@@ -72,7 +72,7 @@ For resistance-mode, you can customize the behaviour to your needs.
 ## Linux: (Root required)
 ** to be supplied, since I have no linux environment to test
 
-Refer to [AntBridge](https://github.com/pepelkod/AntBridge)) installation instructions for hints.
+Refer to [AntBridge](https://github.com/pepelkod/AntBridge)' installation instructions for hints.
 
 ## Windows:
 You will need to reinstall your trainer as a libusb-win32 device:
