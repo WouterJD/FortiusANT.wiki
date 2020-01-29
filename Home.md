@@ -91,8 +91,11 @@ https://github.com/WouterJD/FortiusANT
 
 To install the required python libraries:
 	pip install -r requirements.txt
+
 download libusb-win32-devel-filter:
+
 	https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.0/ 
+
 	(or easier, use Zadig to install libusb driver)
 
 
