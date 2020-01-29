@@ -86,13 +86,13 @@ You will need to reinstall your trainer as a libusb-win32 device:
 7. Select libusb-win32 devices
 8. Select ANT USB Stick 2, then OK in the warning, then close
 
-Download the python code for the application from:
+Download the python code or executable for the application from:
 https://github.com/WouterJD/FortiusANT
 
-To install the required python libraries:
+Install the required python libraries (not required when executable is used):
      pip install -r requirements.txt
 
-download libusb-win32-devel-filter:
+Download libusb-win32-devel-filter:
 https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.0/ 
 (or easier, use Zadig to install libusb driver)
 
