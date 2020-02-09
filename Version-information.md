@@ -1,6 +1,6 @@
 # Functional changes:
 ## 2020-xx-xx Version 2.2
-Published with listed changes
+Published with the following changes:
 
 2020-02-09 FortiusANT -H parameter added.
 
