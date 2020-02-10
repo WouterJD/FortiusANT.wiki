@@ -141,6 +141,7 @@ resistance data for the trainer
                         usbTrainer      = 8
     FTP                 Your functional threshold power
     FACTOR              Correction factor 0.9 ... 1.10
+    HRM                 The device ID of the Heart Rate Monitor to be used (0: pair with first found)
     RESISTANCE          The upper and lower ftp for resistance mode.
 
 
