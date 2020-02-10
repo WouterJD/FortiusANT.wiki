@@ -1,6 +1,8 @@
 # Functional changes:
-## 2020-xx-xx Version 2.2
+## 2020-02-10 Version 2.2
 Published with the following changes:
+
+2020-02-10 Speed and Cadence Sensor code samples added
 
 2020-02-09 FortiusANT -H parameter added.
 
