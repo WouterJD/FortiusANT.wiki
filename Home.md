@@ -98,7 +98,7 @@ https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.
 
 
 # Command line
-USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g]
+USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g] [-H HRM]
                      [-m] [-M] [-n] [-p FACTOR] [-r RESISTANCE] [-s]
 
 Program to broadcast data from USB Tacx Fortius trainer, and to receive
@@ -111,6 +111,7 @@ resistance data for the trainer
     -d DEBUG,             Show debugging data
     -f FTP,               FTP of the rider, default=200
     -g,                   Run with graphical user interface
+    -H HRM,               Use this Heart Rate Monitor (0: default, -1: none, undefined: use Tacx Fortius)
     -m,                   Run manual power (ignore target from usbDongle)
     -M,                   Run manual grade (ignore target from usbDongle)
     -n,                   Do not calibrate before start
