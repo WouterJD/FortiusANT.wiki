@@ -58,7 +58,11 @@ Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/b
 
 ## Conclusion
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
+
 Tip 1: define -b and -f according to reality
+
 Tip 2: start with a "fixy" to see what happens to Zwift without changing gears
+
 Tip 3: experiment with -r to see what happens when the powercurve is tilted
+
 Post your experiences as issues; I'm curious what all happens.
