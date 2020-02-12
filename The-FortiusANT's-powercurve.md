@@ -57,7 +57,7 @@ Required powers and resistance are equal to the example above, but now gear-chan
 Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/blob/master/FortiusANT%20-%20Powercurve.xlsm) and experiment with the powercurve interactively!
 
 ## Other sources:
-Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) What Zwift says about decents:
+Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) what Zwift says about decents.
 
 
 ## Conclusion
