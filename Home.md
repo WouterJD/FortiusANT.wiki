@@ -7,8 +7,8 @@ Fortius ANT is a python-program, developed on Windows 7-64, for Tacx Fortius.
 Of course it may run on other environments, feed-back is highly appreciated.
 
 # Thanks
-FortiusANT is based upon the methods and architecture from 'antifier' (https://github.com/john-38787364/antifier)
-and uses the interface description from 'totalreverse' (https://github.com/totalreverse/ttyT1941)
+FortiusANT is based upon the methods and architecture from [antifier](https://github.com/john-38787364/antifier)
+and uses the interface description from [totalreverse](https://github.com/totalreverse/ttyT1941)
 and without their work, FortiusANT would not have existed. Also thanks to [Golden Cheetah](https://github.com/GoldenCheetah/GoldenCheetah/) for iMagic resistance formula's.
 
 # Description
