@@ -22,10 +22,15 @@ Test Results (Target Power in column header, result power in the table)
 ```
 
 Conclusions:
+
 a- 50Watt at 50km/hr gives odd readings but that's not too strange.
+
 b- Overall measured power correponds with TargetPower.
+
 c- Multiple measurements give different results within 5%
+
 Tests are done intermittently and hence have different brake and tyre temperatures.
+
 
 Assumption
 Attempts to improve the algorithm may be useless, since it should not be more exact than the Tacx Fortius (was designed for).
