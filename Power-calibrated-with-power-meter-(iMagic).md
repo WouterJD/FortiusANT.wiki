@@ -34,7 +34,7 @@ Res     10km/H  20km/H  30km/H  40km/H
 240     75      210     390     
 250     75      210     390     
  ```
-The power curve of the iMagic is as show below, where the range R=50...200 seems quite lineair.
+The power curve of the iMagic is as shown below, where the range R=50...200 seems quite lineair.
 ![image](https://user-images.githubusercontent.com/47486941/76101245-6aec6380-5fce-11ea-89c3-81fe627a4a7a.png)
 
 # Convert Resistance to Power formula's
