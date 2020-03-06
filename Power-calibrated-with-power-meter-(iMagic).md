@@ -64,9 +64,9 @@ A good formula for the constants 65, 50 and 19 is `2.2 * Speed` and validation s
 
 But there is no lineair solution for 1.50, 0.78 and .27, so let's go for F = ax2 + bx + c (where x=Speed)
  ```
-    1.50 = 100 a + 10 b + c
+    0.27 = 100 a + 10 b + c
     0.78 = 400 a + 20 b + c
-    0.27 = 900 a + 30 b + c  ==> F = 0.001543 Speed2 + 0.0001848 * Speed + 0.1058
+    1.50 = 900 a + 30 b + c  ==> F = 0.001543 Speed2 + 0.0001848 * Speed + 0.1058
                              <==>     Speed2 / 648    + Speed / 5411 + 0.1058
  ```
 and the final formula then becomes:
@@ -87,8 +87,8 @@ To check:
             R = 200; P = 200 * (30 * 30 / 648 + 30 / 5411 + 0.1058) + 2.2 * 30 = 366
  ```
 
-With the Measured and Calculated values into one graph, the result is:
-![image](https://user-images.githubusercontent.com/47486941/76101379-9ff8b600-5fce-11ea-993f-c6751c3af406.png)
+With the Powermeter-measured and Formula-calculated values into one graph, the result is as shown and close enough to be used (or at least tested):
+![image](https://user-images.githubusercontent.com/47486941/76105488-5364a900-5fd5-11ea-9465-052deca914da.png)
 
 # Code for Resistance2Power
  ```
@@ -102,6 +102,7 @@ def Resistance2Power(Resistance, SpeedKmh):
         return round(Resistance / PowerResistanceFactor * WheelSpeed, 1)
  ```
 
+Looking forward to feedback from real-life!
 
 
 
