@@ -3,7 +3,7 @@
 
 The test is performed as follows:
 - FortiusANT is operated in manual mode (-m flag), modifying the power from 10...250 in 10 Watt steps.
-- The power as selected is transferred directly to the iMagic (Resistance = TargetPower) without intermediate formula.
+- The power as selected is transferred directly to the iMagic (Resistance = TargetPower) without intermediate formula. (The code is changed for this)
 
 Results of the test are:
  ```
