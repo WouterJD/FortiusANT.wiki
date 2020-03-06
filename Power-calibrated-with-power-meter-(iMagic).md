@@ -101,7 +101,7 @@ def Resistance2Power(Resistance, SpeedKmh):
         WheelSpeed = Speed2Wheel(SpeedKmh)
         return round(Resistance / PowerResistanceFactor * WheelSpeed, 1)
  ```
-# code for Power2Resistance
+# Code for Power2Resistance
 It's the inverse function and the algorithm then is:
  ```
 Resistance2PowerLegacy        = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh
