@@ -96,12 +96,24 @@ def Resistance2Power(Resistance, SpeedKmh):
     global LegacyProtocol
 
     if LegacyProtocol:
-        return round(((Resistance * (SpeedKmh* SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh, 1)
+        return round(Resistance * (SpeedKmh* SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh, 1)
     else:
         WheelSpeed = Speed2Wheel(SpeedKmh)
         return round(Resistance / PowerResistanceFactor * WheelSpeed, 1)
  ```
+# code for Power2Resistance(PowerInWatt, SpeedKmh, Cadence)
+It's the inverse function and the algorithm then is:
+ ```
+Resistance2PowerLegacy        = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh
 
+<==> PowerInWatt              = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh
+<==> PowerInWatt- 2.2 * Speed = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058)
+ ==> Resistance               = (PowerInWatt - 2.2 * SpeedKmh) / (SpeedKmh* SpeedKmh / 648 + SpeedKmh/ 5411 + 0.1058)
+ ```
+
+
+
+# Feedback
 Looking forward to feedback from real-life!
 
 
