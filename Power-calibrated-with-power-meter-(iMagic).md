@@ -108,7 +108,7 @@ Resistance2PowerLegacy        = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedK
 
 <==> PowerInWatt              = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058) + 2.2 * SpeedKmh
 <==> PowerInWatt- 2.2 * Speed = Resistance * (SpeedKmh * SpeedKmh / 648 + SpeedKmh / 5411 + 0.1058)
- ==> Resistance               = (PowerInWatt - 2.2 * SpeedKmh) / (SpeedKmh* SpeedKmh / 648 + SpeedKmh/ 5411 + 0.1058)
+==>  Resistance               = (PowerInWatt - 2.2 * SpeedKmh) / (SpeedKmh* SpeedKmh / 648 + SpeedKmh/ 5411 + 0.1058)
  ```
 
 
