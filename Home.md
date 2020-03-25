@@ -112,8 +112,8 @@ resistance data for the trainer
     -f FTP,               FTP of the rider, default=200
     -g,                   Run with graphical user interface
     -H HRM,               Use this Heart Rate Monitor (0: default, -1: none, undefined: use Tacx Fortius)
-    -m,                   Run manual power (ignore target from usbDongle)
-    -M,                   Run manual grade (ignore target from usbDongle)
+    -m,                   Run manual power (ignore target from antDongle)
+    -M,                   Run manual grade (ignore target from antDongle)
     -n,                   Do not calibrate before start
     -p FACTOR,            Adjust target Power by multiplying by this factor
     -r RESISTANCE,        FTP percentages for resistance mode, default=150/100
