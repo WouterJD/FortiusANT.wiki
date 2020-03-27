@@ -39,6 +39,12 @@ But -something that is unlikely in the field- we do NOT change gears, like a fix
       15  |   215  |     63   |  50 x 20 |    19  |    4684
       20  |   220  |     50   |  50 x 20 |    15  |    5991
 
+## Powercurve
+
+The previous table is intended to get a feeling on a power-curve but is not practical to implement (for each grade a power and cadence is set as a simple assumption). 
+Therefore the powercurve could be made a lineair division from -20% to +20% with the formula:
+
+     > Resistance = 1485 + (5991 - 1485) / (20 - -20) * Grade
 
 
 
