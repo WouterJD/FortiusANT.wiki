@@ -7,7 +7,7 @@ This time I will go through the steps in a simple way and hope that it is clear 
 My bicycle has wheels with a circumference of 2.096m with it's Tacx trainer tyre mounted and has 50/34 chainring and a 15/25 cassette. The rider has an ftp of 200Watt.
 
 These parameters are the default settings for FortiusANT (guess why) and could be set explicitly as follows:
-> FortiusANT -b 2.096,50/34,15/25 -f 200
+> FortiusANT -b 2.096,50/34,15/25 -f 200 -r 150/100
 
 # Resistance for a flat ride
 If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear-ratio 50x20 which would be in the middle of the cassette. This allows to gear-up to 50x15 or gear-down to 50x25. Let's assume I ride with a cadence of 100rpm.
@@ -83,17 +83,30 @@ If in addition to using the cassette, the chainring is also used the effect is:
 Again, the power curve gets steeper (R=1114 ... 11014) and gear-shifting will be even more necessary.
 Note however that your Cadence and delivered power does NOT change; the difference is the wheel-speed and the shifting-experience.
 
+# The final powercurve
 
+    Tyre = 2.096
+    Grade |  Power        | Cadence |  Ratio   |  Speed |  Resistance
+     -20  |  R-down * ftp |   100   |  fL x rS |        |    R-min
+     -20  |  100% * 200   |   100   |  50 x 15 |    42  |    2043
+     ...
+      20  |  R-up * ftp   |    50   |  fS x rL |        |    R-max
+      20  |  150% * 200   |    50   |  34 x 25 |     9  |    15019
 
+## Powercurve
+The powercurve is a lineair division from -20% to +20% with the formula:
 
+     > Resistance = R-min + ( (R-max - R-min) / (up - down) * (TargetGrade - down) ) 
 
+## Customizations
+You can influence the powercurve with the -b, -f and -r command-line parameters. The default values as used above are:
+> FortiusANT -b 2.096,50/34,15/25 -f 200 -r 150/100
 
+# Conclusion
+FortiusANT's resistance is lineairly interpolated with the requested Grade between two extreme's R-Min and R-Max as calculated based upon parameters as supplied on the command-line interface.
 
+The requested power is lineair with the rider's ftp.
 
+I hope this post assists in understanding the idea behing the powercurve and that the curve is highly customizable with the parameters -f -b and -r.
 
-
-
-
-
-
-
+Comments and suggestions very welcome, please post an issue!
