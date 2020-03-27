@@ -4,7 +4,7 @@ For most users of FortiusANT the first step is to get the software working. As s
 This time I will go through the steps in a simple way and hope that it is clear for the users of FortiusANT.
 
 # The bicycle and the rider
-My bicycle has wheels with a circumference of 2.096m with it's Tacx trainer tyre mounted and has 50/34 chainring and a 15/25 cassette. The rider has an ftp of 200Watt.
+My bicycle has wheels with a circumference of 2.096m with it's Tacx trainer tyre mounted and has 50/34 chainring and a 15/25 cassette. The rider has an ftp of 200Watt. When riding uphill +20% the rider performs 300Watt (cadence=50) and downhill -20% the normal ftp at a cadence of 100 rpm.
 
 These parameters are the default settings for FortiusANT (guess why) and could be set explicitly as follows:
 > FortiusANT -b 2.096,50/34,15/25 -f 200 -r 150/100
