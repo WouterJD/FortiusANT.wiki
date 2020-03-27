@@ -14,7 +14,9 @@ If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear
 The resistance for the FortiusBrake is calculated as `PowerInWatt * PowerResistanceFactor / Speed`.
 
 ## This setup results in the following resistance:
-    Tyre = 2.096  |  Grade =   0%  |  Power = 200W  |  Cadence = 100 rpm  |  Ratio = 50x20  |  Speed = 31km/hr  |  R=2724
+    Tyre = 2.096
+    Grade |  Power |  Cadence |  Ratio   |  Speed |  Resistance
+       0  |   200  |    100   |  50 x 20 |    31  |    2724
 
 This resistance is realistic (for the given rider with ftp 200W and described bicycle) and allows to speed-up (higher power) or ease-down (less power). Got it?
 
@@ -25,16 +27,17 @@ When riding downhill we spend less power (200...120) with an increasing cadence 
 But -something that is unlikely in the field- we do NOT change gears, like a fixy. We stay in 50x20. The main reason is to keep the wheelspeed as high as possible, because the brake-style trainers (like Fortius) do not work well with low wheelspeeds; the wheel starts slipping on the braking roll. Another argument could be that changing gears on a stationary bike does not make much sense; for training the cadence is more important.
 
 ## The resulting resistance table is now:
-    Tyre = 2.096  |  Grade = -20%  |  Power = 120W  |  Cadence = 110 rpm  |  Ratio = 50x20  |  Speed = 35km/hr  |  R=1485
-    Tyre = 2.096  |  Grade = -15%  |  Power = 140W  |  Cadence = 108 rpm  |  Ratio = 50x20  |  Speed = 34km/hr  |  R=1765
-    Tyre = 2.096  |  Grade = -10%  |  Power = 160W  |  Cadence = 106 rpm  |  Ratio = 50x20  |  Speed = 33km/hr  |  R=2055
-    Tyre = 2.096  |  Grade = - 5%  |  Power = 180W  |  Cadence = 104 rpm  |  Ratio = 50x20  |  Speed = 32km/hr  |  R=2357
-    Tyre = 2.096  |  Grade =   0%  |  Power = 200W  |  Cadence = 100 rpm  |  Ratio = 50x20  |  Speed = 31km/hr  |  R=2724
-    Tyre = 2.096  |  Grade =   5%  |  Power = 205W  |  Cadence =  88 rpm  |  Ratio = 50x20  |  Speed = 28km/hr  |  R=3190
-    Tyre = 2.096  |  Grade =  10%  |  Power = 210W  |  Cadence =  75 rpm  |  Ratio = 50x20  |  Speed = 24km/hr  |  R=3813
-    Tyre = 2.096  |  Grade =  15%  |  Power = 215W  |  Cadence =  63 rpm  |  Ratio = 50x20  |  Speed = 20km/hr  |  R=4684
-    Tyre = 2.096  |  Grade =  20%  |  Power = 220W  |  Cadence =  50 rpm  |  Ratio = 50x20  |  Speed = 16km/hr  |  R=5991
-
+    Tyre = 2.096
+    Grade |  Power |  Cadence |  Ratio   |  Speed |  Resistance
+     -20  |   120  |    110   |  50 x 20 |    35  |    1485
+     -15  |   140  |    108   |  50 x 20 |    34  |    1765
+     -10  |   160  |    106   |  50 x 20 |    33  |    2055
+     - 5  |   180  |    104   |  50 x 20 |    32  |    2357
+       0  |   200  |    100   |  50 x 20 |    31  |    2724
+       5  |   205  |     88   |  50 x 20 |    28  |    3190
+      10  |   210  |     75   |  50 x 20 |    23  |    3813
+      15  |   215  |     63   |  50 x 20 |    19  |    4684
+      20  |   220  |     50   |  50 x 20 |    15  |    5991
 
 
 
