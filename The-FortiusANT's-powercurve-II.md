@@ -13,9 +13,8 @@ These parameters are the default settings for FortiusANT (guess why) and could b
 If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear-ratio 50x20 which would be in the middle of the cassette. This allows to gear-up to 50x15 or gear-down to 50x25. Let's assume I ride with a cadence of 100rpm.
 The resistance for the FortiusBrake is calculated as `PowerInWatt * PowerResistanceFactor / Speed`.
 
-This Results in the following setup and resistance:
-
-` Tyre = 2.096  |  Grade =   0%  |  Power = 200W  |  Cadence = 100 rpm  |  Ratio = 50x20  |  Speed = 31km/hr  |  R=2724`
+## This setup results in the following resistance:
+    Tyre = 2.096  |  Grade =   0%  |  Power = 200W  |  Cadence = 100 rpm  |  Ratio = 50x20  |  Speed = 31km/hr  |  R=2724
 
 This resistance is realistic (for the given rider with ftp 200W and described bicycle) and allows to speed-up (higher power) or ease-down (less power). Got it?
 
@@ -24,7 +23,8 @@ This resistance is realistic (for the given rider with ftp 200W and described bi
 Let's extend the table to riding up=/downhill:
 When riding downhill we spend less power (200...120) with an increasing cadence and uphill a bit more (200...220) with decresing cadence and hence the speed changes as well.
 But -something that is unlikely in the field- we do NOT change gears, like a fixy. We stay in 50x20. The main reason is to keep the wheelspeed as high as possible, because the brake-style trainers (like Fortius) do not work well with low wheelspeeds; the wheel starts slipping on the braking roll. Another argument could be that changing gears on a stationary bike does not make much sense; for training the cadence is more important.
-##The resulting resistance is now:
+
+## The resulting resistance table is now:
     Tyre = 2.096  |  Grade = -20%  |  Power = 120W  |  Cadence = 110 rpm  |  Ratio = 50x20  |  Speed = 35km/hr  |  R=1485
     Tyre = 2.096  |  Grade = -15%  |  Power = 140W  |  Cadence = 108 rpm  |  Ratio = 50x20  |  Speed = 34km/hr  |  R=1765
     Tyre = 2.096  |  Grade = -10%  |  Power = 160W  |  Cadence = 106 rpm  |  Ratio = 50x20  |  Speed = 33km/hr  |  R=2055
