@@ -104,7 +104,7 @@ You can influence the powercurve with the -b, -f and -r command-line parameters.
 > FortiusANT -b 2.096,50/34,15/25 -f 200 -r 150/100
 
 # Conclusion
-FortiusANT's resistance is lineairly interpolated with the requested Grade between two extreme's R-Min and R-Max as calculated based upon parameters as supplied on the command-line interface.
+FortiusANT's resistance is lineairly interpolated with the requested Grade between two extremes R-Min and R-Max as calculated based upon parameters as supplied on the command-line interface.
 
 The requested power is lineair with the rider's ftp.
 
