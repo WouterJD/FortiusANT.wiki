@@ -11,6 +11,7 @@ These parameters are the default settings for FortiusANT (guess why) and could b
 
 # Resistance for a flat ride
 If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear-ratio 50x20 which would be in the middle of the cassette. This allows to gear-up to 50x15 or gear-down to 50x25. Let's assume I ride with a cadence of 100rpm.
+
 The resistance for the FortiusBrake is calculated as `PowerInWatt * PowerResistanceFactor / Speed`.
 
 ## This setup results in the following resistance:
