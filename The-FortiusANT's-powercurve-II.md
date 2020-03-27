@@ -46,7 +46,42 @@ Therefore the powercurve could be made a lineair division from -20% to +20% with
 
      > Resistance = 1485 + (5991 - 1485) / (20 - -20) * Grade
 
+# Alternative 1 - use casette
+Of course we could add another element: shift through the casette, providing the following results
 
+    Tyre = 2.096
+    Grade |  Power |  Cadence |  Ratio   |  Speed |  Resistance
+     -20  |   120  |    110   |  50 x 15 |    46  |    1114
+     -15  |   140  |    108   |  50 x 16 |    42  |    1412
+     -10  |   160  |    106   |  50 x 17 |    39  |    1747
+     - 5  |   180  |    104   |  50 x 19 |    34  |    2239
+       0  |   200  |    100   |  50 x 20 |    31  |    2724
+       5  |   205  |     88   |  50 x 21 |    26  |    3350
+      10  |   210  |     75   |  50 x 22 |    21  |    4194
+      15  |   215  |     63   |  50 x 23 |    17  |    5387
+      20  |   220  |     50   |  50 x 25 |    12  |    7490
+
+## Powercurve
+The power curve is getting steeper (R=1114 ... 7490) which will cause you will have to shift gears to maintain the required effort.
+
+# Alternative 2 - use casette AND chainring
+If in addition to using the cassette, the chainring is also used the effect is:
+
+    Tyre = 2.096
+    Grade |  Power |  Cadence |  Ratio   |  Speed |  Resistance
+     -20  |   120  |    110   |  50 x 15 |    46  |    1114
+     -15  |   140  |    108   |  50 x 16 |    42  |    1412
+     -10  |   160  |    106   |  50 x 17 |    39  |    1747
+     - 5  |   180  |    104   |  50 x 19 |    34  |    2239
+       0  |   200  |    100   |  50 x 20 |    31  |    2724
+       5  |   205  |     88   |  34 x 15 |    25  |    3519
+      10  |   210  |     75   |  34 x 19 |    16  |    5327
+      15  |   215  |     63   |  34 x 23 |    11  |    7923
+      20  |   220  |     50   |  34 x 25 |     8  |    11014
+
+## Powercurve
+Again, the power curve gets steeper (R=1114 ... 11014) and gear-shifting will be even more necessary.
+Note however that your Cadence and delivered power does NOT change; the difference is the wheel-speed and the shifting-experience.
 
 
 
