@@ -24,7 +24,7 @@ This resistance is realistic (for the given rider with ftp 200W and described bi
 # Simple extension to riding up/downhill
 
 Let's extend the table to riding up=/downhill:
-When riding downhill we spend less power (200...120) with an increasing cadence and uphill a bit more (200...220) with decresing cadence and hence the speed changes as well.
+When riding downhill we spend less power (200...120) with an increasing cadence and uphill a bit more (200...220) with decreasing cadence and hence the speed changes as well.
 But -something that is unlikely in the field- we do NOT change gears, like a fixy. We stay in 50x20. The main reason is to keep the wheelspeed as high as possible, because the brake-style trainers (like Fortius) do not work well with low wheelspeeds; the wheel starts slipping on the braking roll. Another argument could be that changing gears on a stationary bike does not make much sense; for training the cadence is more important.
 
 ## The resulting resistance table is now:
@@ -45,10 +45,10 @@ But -something that is unlikely in the field- we do NOT change gears, like a fix
 The previous table is intended to get a feeling on a power-curve but is not practical to implement (for each grade a power and cadence is set as a simple assumption). 
 Therefore the powercurve could be made a lineair division from -20% to +20% with the formula:
 
-     > Resistance = 1485 + (5991 - 1485) / (20 - -20) * Grade
+     > Resistance = 1485 + (5991 - 1485) / (20 - -20) * (Grade - -20)
 
-# Alternative 1 - use casette
-Of course we could add another element: shift through the casette, providing the following results
+# Alternative 1 - use cassette
+Of course we could add another element: shift through the cassette, providing the following results:
 
     Tyre = 2.096
     Grade |  Power |  Cadence |  Ratio   |  Speed |  Resistance
@@ -65,7 +65,7 @@ Of course we could add another element: shift through the casette, providing the
 ## Powercurve
 The power curve is getting steeper (R=1114 ... 7490) which will cause you will have to shift gears to maintain the required effort.
 
-# Alternative 2 - use casette AND chainring
+# Alternative 2 - use cassette AND chainring
 If in addition to using the cassette, the chainring is also used the effect is:
 
     Tyre = 2.096
