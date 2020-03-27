@@ -108,6 +108,6 @@ FortiusANT's resistance is lineairly interpolated with the requested Grade betwe
 
 The requested power is lineair with the rider's ftp.
 
-I hope this post assists in understanding the idea behing the powercurve and that the curve is highly customizable with the parameters -f -b and -r.
+I hope this post assists in understanding the idea behing the powercurve and that the curve is highly customizable with the parameters -b -f and -r.
 
 Comments and suggestions very welcome, please post an issue!
