@@ -1,5 +1,3 @@
-hidden: 1
-
 # Introduction
 For most users of FortiusANT the first step is to get the software working. As soon as task-accomplished, the second challenges poses: how to get a realistic feeling when Zwifting. In my opinion, this is the real challenge for trainer-manufacturers: how to translate "Slope or Grade" into such a resistance that it gives a realistic feeling, is doable for the cyclist and achieveable for the trainer itself.
 
