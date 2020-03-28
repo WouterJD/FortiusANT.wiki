@@ -53,8 +53,8 @@ The previous table is intended to get a feeling on what a powercurve is.
 If we use the outer values of the table as a reference (1485 and 5991) the curve could be translated into the following formula
 
      Resistance = 1485 + (5991 - 1485) / (20 - -20) * (Grade - -20)
-                = 1485 + 113 * (Grade + 20) 
-                = 3720 + 113 * Grade
+                = 1485 + 112,65 * (Grade + 20) 
+                = 3738 + 112,65 * Grade
 
 being a lineair division based upon the two chosen reference-points at -20% and +20%.
 
