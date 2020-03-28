@@ -56,7 +56,7 @@ If we use the outer values of the table as a reference (1485 and 5991) the curve
                 = 1485 + 113 * (Grade + 20) 
                 = 3720 + 113 * Grade
 
-being a lineair division from -20% to +20%.
+being a lineair division based upon the two chosen reference-points at -20% to +20%.
 
 # Alternative 1 - use cassette
 Of course we could add another element: shift through the cassette, providing the following results:
