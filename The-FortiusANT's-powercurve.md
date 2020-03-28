@@ -59,8 +59,6 @@ Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/b
 ## Other sources:
 Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) what Zwift says about decents.
 
-Also read [The FortiusANT's powercurve (2)](https://github.com/WouterJD/FortiusANT/wiki/The-FortiusANT's-powercurve-(2)).
-
 ## Conclusion
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
 
