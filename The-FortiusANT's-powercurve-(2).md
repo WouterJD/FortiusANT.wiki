@@ -4,13 +4,13 @@ For most users of FortiusANT the first step is to get the software working. As s
 This time I will go through the steps in a simple way and hope that it is clear for the users of FortiusANT.
 
 # The bicycle and the rider
-My bicycle has wheels with a circumference of 2.096m with it's Tacx trainer tyre mounted and has 50/34 chainring and a 15/25 cassette. The rider has an ftp of 200Watt. When riding uphill +20% the rider performs 300Watt (cadence=50) and downhill -20% the normal ftp at a cadence of 100 rpm.
+My bicycle has wheels with a circumference of 2.096m with it's Tacx trainer tyre mounted and has 50/34 chainring and a 15/25 cassette. The rider has an ftp of 200Watt. When riding uphill +20% the rider performs 300Watt (150%) at a cadence of 50rpm and downhill -20% the normal ftp (100%) at a cadence of 100 rpm.
 
 These parameters are the default settings for FortiusANT (guess why) and could be set explicitly as follows:
 > FortiusANT -b 2.096,50/34,15/25 -f 200 -r 150/100
 
 # Resistance for a flat ride
-If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear-ratio 50x20 which would be in the middle of the cassette. This allows to gear-up to 50x15 or gear-down to 50x25. Let's assume I ride with a cadence of 100rpm.
+If I would ride on a flat surface, I could do 30km/hr. Let's do that with a gear-ratio 50x20 which would be in the middle of the cassette. Let's assume I ride with a cadence of 100rpm.
 
 The resistance for the FortiusBrake is calculated as `PowerInWatt * PowerResistanceFactor / Speed`.
 
