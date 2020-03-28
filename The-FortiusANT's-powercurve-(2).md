@@ -42,7 +42,7 @@ But -something that is unlikely in the field- we do NOT change gears, like a fix
 
 Notes:
 - Grade is the primary entry for the table
-- Power and Cadence is (perhaps arbitrarily) chosen
+- Power and Cadence is (perhaps arbitrarily) chosen as described above
 - Ratio is kept fixed
 - Speed results from Tyre, Cadence and Ratio
 - Resistance results from the formula `PowerInWatt * PowerResistanceFactor / Speed`
