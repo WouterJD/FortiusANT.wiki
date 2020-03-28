@@ -119,7 +119,6 @@ The command-line for this formula would be
 
 And -yes, agreed- 100%ftp at grade=-20% and +150%ftp at grade=+20 is completely arbitrarily chosen!
 
-## Powercurve
 The powercurve is a lineair division from -20% to +20% with the formula:
 
      Resistance = R-min + ( (R-max - R-min) / (up - down) * (TargetGrade - down) ) 
