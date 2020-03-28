@@ -9,10 +9,8 @@ FortiusANT uses a power curve that works with two reference points:
 During a resistance mode exercise (e.g. using Zwift); the resistance is calculated lineairly between the two reference points which are expressed as Resistance (not power).
 
 The reference points are calculated as follows:
-
-> ResistanceUp = PowerUp / SpeedUp = 1.5 ftp / ( CadenceUp * Tyre * FrontS / CassetteL ) * constant.
-
-> ResistanceDown = PowerDown / SpeedDown = 1.5 ftp / ( CadenceDown * Tyre * FrontL / CassetteS ) * constant.
+- ResistanceUp = PowerUp / SpeedUp = 1.5 ftp / ( CadenceUp * Tyre * FrontS / CassetteL ) * constant.
+- ResistanceDown = PowerDown / SpeedDown = 1.5 ftp / ( CadenceDown * Tyre * FrontL / CassetteS ) * constant.
 
 Where Tyre is the circumference of the bicycle-wheel, FrontS is the small chainring and CassetteL is the large cassette sprocket, FrontL is the large chainring and CassetteS is the small cassette sprocket.
 
