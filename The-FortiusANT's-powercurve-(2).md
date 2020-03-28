@@ -56,7 +56,10 @@ If we use the outer values of the table as a reference (1485 and 5991) the curve
                 = 1485 + 113 * (Grade + 20) 
                 = 3720 + 113 * Grade
 
-being a lineair division based upon the two chosen reference-points at -20% to +20%.
+being a lineair division based upon the two chosen reference-points at -20% and +20%.
+
+The command-line for this formula would be
+> FortiusANT -b 2.096,50/50,20/20 -f 200 -r 110/60
 
 # Alternative 1 - use cassette
 Of course we could add another element: shift through the cassette, providing the following results:
@@ -76,6 +79,11 @@ Of course we could add another element: shift through the cassette, providing th
 ## Powercurve
 The power curve is getting steeper (R=1114 ... 7490) which will cause you will have to shift gears to maintain the required effort.
 
+
+The command-line for this formula would be
+> FortiusANT -b 2.096,50/50,15/25 -f 200 -r 110/60
+
+
 # Alternative 2 - use cassette AND chainring
 If in addition to using the cassette, the chainring is also used the effect is:
 
@@ -94,6 +102,10 @@ If in addition to using the cassette, the chainring is also used the effect is:
 ## Powercurve
 Again, the power curve gets steeper (R=1114 ... 11014) and gear-shifting will be even more necessary.
 Note however that your Cadence and delivered power does NOT change; the difference is the wheel-speed and the shifting-experience.
+
+The command-line for this formula would be
+> FortiusANT -b 2.096,50/34,15/25 -f 200 -r 110/60
+
 
 # The final powercurve
 
