@@ -22,7 +22,7 @@ If you look at this powercurve you find the two reference points:
 - Left top: -20% 100/min 200Watt
 - Right bottom: +20% 50/min 300Watt
 
-If the requested rade=0% and you ride with a cadence of 75 the required power would be 300Watt.
+If the requested grade=0% and you ride with a cadence of 75 the required power would be 300Watt.
 
 ## The FortiusANT command line parameters
 To be able to calculate the powercurve the following inputs are required:
