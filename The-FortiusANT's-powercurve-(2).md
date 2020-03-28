@@ -49,10 +49,14 @@ Notes:
 
 ## Powercurve
 
-The previous table is intended to get a feeling on a power-curve but is not practical to implement (for each grade a power and cadence is set as a simple assumption). 
-Therefore the powercurve could be made a lineair division from -20% to +20% with the formula:
+The previous table is intended to get a feeling on what a powercurve is. 
+If we use the outer values of the table as a reference (1485 and 5991) the curve could be translated into the following formula
 
-     > Resistance = 1485 + (5991 - 1485) / (20 - -20) * (Grade - -20)
+     Resistance = 1485 + (5991 - 1485) / (20 - -20) * (Grade - -20)
+                = 1485 + 113 * (Grade + 20) 
+                = 3720 + 113 * Grade
+
+being a lineair division from -20% to +20%.
 
 # Alternative 1 - use cassette
 Of course we could add another element: shift through the cassette, providing the following results:
