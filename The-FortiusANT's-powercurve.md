@@ -60,7 +60,7 @@ Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/b
 Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) what Zwift says about decents.
 
 ## "Digital gearbox"
-After having set all options for an optional powercurve it may still be that the resistance feels too soft/hard for a specific grade in Zwift. There the digital gearbox comes in.
+After having set all options for an optimal powercurve it may still be that the resistance feels too soft/hard for a specific grade in Zwift. That's where the digital gearbox comes in.
 Use the up/down arrows on the headunit (in grade mode) to increment/decrement the resistance with 10%.
 
 So if Zwift tells FortiusANT to ride up with 10%, resulting in a resistance of 2000 representing a power of 150Watt (purely hypothetical figures), the up-button causes resistance to go to 2200 (165Watt) and the down-button causes resistance to go to 1800 (135Watt).
