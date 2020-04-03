@@ -5,6 +5,7 @@ To understand the following, read [the basic formula's](https://github.com/Woute
 While studing the subject, the following starting points are detected:
 - The wheelspeed is not relevant, which is confirmed by the newer direct-drive trainers (there is no wheel) as well as the behaviour of CTP's that use the applied power from the FE and calculate the speed using their own internal algorithm
 - A zero or negative resistance for slopes of 0% or less (downhill) is impractical. In real life you will enjoy the ride, keeping your legs still and riding downhill. But on a virtual downhill, you would not sit still and enjoy... In real life you will even try to apply force, trying to speed-up even more untill you reach your maximum cadence.
+- Using a standard formula to calculate the required power to ride uphill (power = f(Slope, Speed, Weigth) leads to impractical required resistances since the Fortius wheel tends to slip at low speed with high Resistance.
 
 ## The FortiusANT powercurve
 FortiusANT uses a power curve that works with two reference points:
