@@ -11,7 +11,7 @@ FortiusANT uses a power curve that works with two reference points:
 - When riding +20% (uphill=heavy), we assume a cadence of 50/minute and an applied power of 1.5 fte.
 - When riding -20% (downhill = light), we assume a cadence of 100/minute and an applied power of 1 fte.
 
-During a resistance mode exercise (e.g. using Zwift); the resistance is calculated lineairly between the two reference points which are expressed as Resistance (not power).
+During a resistance mode exercise (e.g. using Zwift); the resistance is calculated lineairly between the two reference points which are expressed as Resistance (not power). So for a slope the Resistance is calculated and the POwer can be varied by increasing/decreasing the cadence and/or changing gears.
 
 The reference points are calculated as follows:
 - ResistanceUp = PowerUp / SpeedUp = 1.5 ftp / ( CadenceUp * Tyre * FrontS / CassetteL ) * constant.
