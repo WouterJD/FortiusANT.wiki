@@ -46,7 +46,7 @@ To be able to calculate the powercurve the following inputs are required:
 FortiusANT accepts these inputs on the command line:
 -b 2.096,50/34,15/25 -f 200 -r 150/100
 
-## A simple example with a fixed gear bike
+### A simple example with a fixed gear bike
 Let's start with a simple example: -b 2.096,50/50,15/15 -f 200 -r 150/100
 Which means we are riding a single-speed bicycle
 
@@ -58,12 +58,12 @@ The Resistance is fixed and hence the power varies with the cadence.
 
 Note that, if your bicycle is not a fixy really but has a 11-35 cassette, you can also vary the required power by changing gears.
 
-## An example with a compact and real cassette
+### An example with a compact and real cassette
 You could also define: -b 2.096,50/34,15/25 -f 200 -r 150/100, having a compact with a real cassette.
 
 Required powers and resistance are equal to the example above, but now gear-changing is **required** to be able to achieve the required targets.
 
-## Try it yourself
+### Try it yourself
 Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/blob/master/FortiusANT%20-%20Powercurve.xlsm) and experiment with the powercurve interactively!
 
 ## Other sources:
@@ -78,12 +78,12 @@ So if Zwift tells FortiusANT to ride up with 10%, resulting in a resistance of 2
 ## Conclusion
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
 
-Tip 1: define -b and -f according to reality
+Step 1: define -b and -f according to reality
 
-Tip 2: start with a "fixy" to see what happens to Zwift without changing gears
+Step 2: start with a "fixy" to see what happens to Zwift without changing gears
 
-Tip 3: experiment with -r to see what happens when the powercurve is tilted
+Step 3: experiment with -r to see what happens when the powercurve is tilted
 
-Tip 4: when Zwifting (grade mode) use the up/down buttons for +10%/-10% resistance change.
+Step 4: when Zwifting (grade mode) use the up/down buttons for +10%/-10% resistance change.
 
 Post your experiences as issues; I'm curious what all happens.
