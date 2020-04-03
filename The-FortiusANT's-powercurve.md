@@ -67,7 +67,10 @@ Required powers and resistance are equal to the example above, but now gear-chan
 ### Try it yourself
 Download [FortiusANT - Powercurve.xlsm](https://github.com/WouterJD/FortiusANT/blob/master/FortiusANT%20-%20Powercurve.xlsm) and experiment with the powercurve interactively!
 
-## Step plan
+### Other sources:
+Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) what Zwift says about decents.
+
+### Step plan
 My suggestion: experiment with this powercurve (-b -f and -r parameters).
 
 Step 1: define -b and -f according to reality
@@ -77,9 +80,6 @@ Step 2: start with a "fixy" to see what happens to Zwift without changing gears
 Step 3: experiment with -r to see what happens when the powercurve is tilted
 
 Step 4: when Zwifting (grade mode) use the up/down buttons for +10%/-10% resistance change.
-
-## Other sources:
-Read [here](https://zwiftinsider.com/trainer-difficulty-on-descents/?utm_medium=push&utm_course=onesignal) what Zwift says about decents.
 
 ## "Digital gearbox"
 After having set all options for an optimal powercurve it may still be that the resistance feels too soft/hard for a specific grade in Zwift. That's where the digital gearbox comes in.
