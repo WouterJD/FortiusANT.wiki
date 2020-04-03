@@ -1,6 +1,11 @@
 Zwift (or similar Cycling Training Programs, CTP's) send commands to the Fitness Equipment (FE) as percentual slope. The FE must convert this to a resistance and FortiusANt does that, using a powercurve.
 To understand the following, read [the basic formula's](https://github.com/WouterJD/FortiusANT/wiki#resistance) first.
 
+## Starting points
+While studing the subject, the following starting points are detected:
+- The wheelspeed is not relevant, which is confirmed by the newer direct-drive trainers (there is no wheel) as well as the behaviour of CTP's that use the applied power from the FE and calculate the speed using their own internal algorithm
+- A zero or negative resistance for slopes of 0% or less (downhill) is impractical. In real life you will enjoy the ride, keeping your legs still and riding downhill. But on a virtual downhill, you would not sit still and enjoy... In real life you will even try to apply force, trying to speed-up even more untill you reach your maximum cadence.
+
 ## The FortiusANT powercurve
 FortiusANT uses a power curve that works with two reference points:
 - When riding +20% (uphill=heavy), we assume a cadence of 50/minute and an applied power of 1.5 fte.
