@@ -1,5 +1,12 @@
 # Functional changes:
 
+## Version 2.5
+**to be released
+Powercurve is displayed graphically as number of teeth on the cassette (standard is 10, range = 3 ... 35).
+Messages are displayed in same font as the measurements, -p Powerfactor no longer displayed.
+Before calibrating, "start pedalling" is displayed.
+Runoff is improved; crashed and messages were not clear.
+
 ## Version 2.4
 2020-03-29 Powercurve can be adjusted runtime, see [wiki](https://github.com/WouterJD/FortiusANT/wiki/The-FortiusANT's-powercurve#digital-gearbox)
 
