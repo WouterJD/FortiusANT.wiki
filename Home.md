@@ -115,7 +115,7 @@ resistance data for the trainer
     -m,                   Run manual power (ignore target from antDongle)
     -M,                   Run manual grade (ignore target from antDongle)
     -n,                   Do not calibrate before start
-    -p FACTOR,            Adjust target Power by multiplying by this factor
+    -p FACTOR,            Adjust target Power by multiplying by this factor for static calibration
     -r RESISTANCE,        FTP percentages for resistance mode, default=150/100
     -s,                   Simulated trainer to test ANT+ connectivity
 
