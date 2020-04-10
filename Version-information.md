@@ -3,6 +3,8 @@
 ## Version 2.5
 **to be released
 
+PowerMode implemented: if you want to do a ride with Zwift/Rouvy for the entertainment and an interval training with TrainerRoad in that route, specify -P on the commandline. During the interval training (PowerMode) the commands from Zwift/Rouvy (Resistance mode) are ignored.
+
 Powercurve is displayed graphically as number of teeth on the cassette (standard is 10, range = 3 ... 35).
 
 Messages are displayed in same font as the measurements, -p Powerfactor no longer displayed.
