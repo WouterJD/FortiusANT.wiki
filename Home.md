@@ -70,7 +70,9 @@ For resistance-mode, you can customize the behaviour to your needs.
 
 # Installation
 ## Python version
-Python version 3 is required. The python version can be checked with the following commands:
+Python version 3 is required. If you have multiple instances of python installed, mind the PATH settings!
+
+The python version can be checked with the following commands:
 >     python --version
 >     pip --version
 You can check whether the most recent pip is installed with the command:
