@@ -64,7 +64,7 @@ For resistance-mode, you can customize the behaviour to your needs.
 - specify the power-level you like. Default is 150/100; you could chose for 200/75.
 
 # Requirements
-- Windows or Linux PC
+- Windows, Linux PC, Macintosh with python 3
 - ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1009 or 0fcf:1008 should work
 - Tacx Fortius trainer. So far tested with 1932 and 1942 head unit
 
