@@ -69,6 +69,17 @@ For resistance-mode, you can customize the behaviour to your needs.
 - Tacx Fortius trainer. So far tested with 1932 and 1942 head unit
 
 # Installation
+## Python version
+Python version 3 is required. The python version can be checked with the following commands:
+>     python --version
+>     pip --version
+You can check whether the most recent pip is installed with the command:
+>     pip install --upgrade pip
+
+As soon as python is installed correctly, the modules that are required for FortiusANT can be installed as follows:
+>     pip install -r requirements.txt
+the requirements file is available in [code/pythoncode](https://github.com/WouterJD/FortiusANT/blob/master/pythoncode/requirements.txt)
+
 ## Linux: (Root required)
 ** to be supplied, since I have no linux environment to test
 
