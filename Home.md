@@ -65,7 +65,7 @@ For resistance-mode, you can customize the behaviour to your needs.
 
 # Requirements
 - Windows, Linux PC, Macintosh with python 3
-- ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1008, 0fcf:1004 or 0fcf:1009 should work
+- ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1004, 0fcf:1008 or 0fcf:1009 should work
 - if Rouvy, Trainer Road, Zwift, etc is used on the same system, a second ANT+ dongle is required
 - Tacx Fortius trainer. So far tested with 1902, 1904, 1932 and 1942 head unit
 
