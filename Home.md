@@ -206,3 +206,6 @@ Cancel is active in all modes.
 If not in an active mode, Up/Down navigate through the menu, Enter activates the selected button and cancel exits FortiusANT.
 
 In manual mode or normal resistance mode, Up/Down increase/decrease the resistance of the Fortius.
+
+![image](https://user-images.githubusercontent.com/47486941/79310608-8b2c0e00-7efc-11ea-816b-813202948105.png)
+
