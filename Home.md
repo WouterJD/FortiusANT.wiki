@@ -69,8 +69,14 @@ For resistance-mode, you can customize the behaviour to your needs.
 - Tacx Fortius trainer. So far tested with 1932 and 1942 head unit
 
 # Installation
+## FortiusANT
+Download the python code or executable for the application from:
+https://github.com/WouterJD/FortiusANT
+
 ## Python version
-Python version 3 is required. If you have multiple instances of python installed, mind the PATH settings!
+Python is NOT required when you use the Windows executable.
+
+Otherwise, Python version 3 is required. If you have multiple instances of python installed, mind the PATH settings!
 
 The python version can be checked with the following commands:
 >     python --version
@@ -81,6 +87,12 @@ You can check whether the most recent pip is installed with the command:
 As soon as python is installed correctly, the modules that are required for FortiusANT can be installed as follows:
 >     pip install -r requirements.txt
 the requirements file is available in [code/pythoncode](https://github.com/WouterJD/FortiusANT/blob/master/pythoncode/requirements.txt)
+
+## MacOS:
+** to be supplied, since I have no MacOS environment to test
+
+Hints:
+libusb can be installed using `brew install libusb`; Get brew if you don't have it already: https://brew.sh/.
 
 ## Linux: (Root required)
 ** to be supplied, since I have no linux environment to test
@@ -98,12 +110,6 @@ You will need to reinstall your trainer as a libusb-win32 device:
 6. Select "Let me select from a list of device drivers on my computer"
 7. Select libusb-win32 devices
 8. Select ANT USB Stick 2, then OK in the warning, then close
-
-Download the python code or executable for the application from:
-https://github.com/WouterJD/FortiusANT
-
-Install the required python libraries (not required when executable is used):
-     pip install -r requirements.txt
 
 Download libusb-win32-devel-filter:
 https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.0/ 
