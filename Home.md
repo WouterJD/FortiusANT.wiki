@@ -201,6 +201,8 @@ Pressing this button stops the currently running process (runoff, calibration or
 ## Buttons on the Fortius console
 There are four buttons: Cancel, Enter, Up, Down.
 
-Cancel is activated in all modes.
+Cancel is active in all modes.
+
 If not in an active mode, Up/Down navigate through the menu, Enter activates the selected button and cancel exits FortiusANT.
-In manual mode, Up/Down increase/decrease the resistance of the Fortius.
+
+In manual mode or normal resistance mode, Up/Down increase/decrease the resistance of the Fortius.
