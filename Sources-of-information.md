@@ -15,3 +15,7 @@ The following links may be usefull to understand the subject:
 [Tyre sizes (dutch)](https://www.fietsonline.com/fietsonderdelen/fietsbanden/fietsband-maten-tabel.html) - To find your tyre circumference.
 
 [Power required to ride a bicycle](https://www.fiets.nl/2016/05/02/de-natuurkunde-van-het-fietsen/)
+
+
+# Interfaces
+Cross-platform user-mode library, for generic access to USB devices: [libusb](https://github.com/libusb/libusb/wiki)
