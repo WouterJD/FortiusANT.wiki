@@ -65,8 +65,9 @@ For resistance-mode, you can customize the behaviour to your needs.
 
 # Requirements
 - Windows, Linux PC, Macintosh with python 3
-- ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1009 or 0fcf:1008 should work
-- Tacx Fortius trainer. So far tested with 1932 and 1942 head unit
+- ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1008, 0fcf:1004 or 0fcf:1009 should work
+- if Rouvy, Trainer Road, Zwift, etc is used on the same system, a second ANT+ dongle is required
+- Tacx Fortius trainer. So far tested with 1902, 1904, 1932 and 1942 head unit
 
 # Installation
 ## FortiusANT
@@ -118,7 +119,7 @@ https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.
 
 # Command line
 USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g] [-H HRM]
-                     [-m] [-M] [-n] [-p FACTOR] [-r RESISTANCE] [-s]
+                     [-m] [-M] [-n] [-p FACTOR] [P] [-r RESISTANCE] [-s]
 
 Program to broadcast data from USB Tacx Fortius trainer, and to receive
 resistance data for the trainer
