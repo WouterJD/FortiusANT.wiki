@@ -18,4 +18,6 @@ The following links may be usefull to understand the subject:
 
 
 # Interfaces
+Easy USB access from Python: [PyUSB 1.0](https://github.com/pyusb/pyusb/blob/master/docs/tutorial.rst)
+
 Cross-platform user-mode library, for generic access to USB devices: [libusb](https://github.com/libusb/libusb/wiki)
