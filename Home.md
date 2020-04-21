@@ -101,21 +101,37 @@ libusb can be installed using `brew install libusb`; Get brew if you don't have 
 Refer to [AntBridge](https://github.com/pepelkod/AntBridge)' installation instructions for hints.
 
 ## Windows:
-You will need to reinstall your trainer as a libusb-win32 device:
-1. Open device manager, right click on the device and click "Uninstall". It may be listed as a "Jungo" device 
+You will need to reinstall your trainer as a libusb-win32 device.
+
+Download software from https://sourceforge.net/projects/libusb-win32/
+- Read the [wiki](https://sourceforge.net/p/libusb-win32/wiki/Home/), sections **download** and **Device Driver 
+Installation**
+- Download libusb-win32-bin-1.2.6.0.zip from [files/libusb-win32-releases/1.2.6.0/](https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.0/)
+- Unzip the file
+
+Uninstall
+- Open device manager, right click on the device and click "Uninstall". It may be listed as a "Jungo" device 
 (see http://www.tacxdata.com/files/support/Windows10driverissues.pdf - DO NOT RUN TacxDriversSetup.exe!)
-2. Unplug the trainer, wait 5 seconds, and plug it back in again
-3. Find it again (usually under other devices>VR-interface)
-4. Right click and select "update driver software"
-5. Select "Browse my computer for driver software"
-6. Select "Let me select from a list of device drivers on my computer"
-7. Select libusb-win32 devices
-8. Select ANT USB Stick 2, then OK in the warning, then close
+- Unplug the trainer, wait 5 seconds, and plug it back in again
 
-Download libusb-win32-devel-filter:
-https://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/1.2.6.0/ 
-(or easier, use Zadig to install libusb driver)
+Install option 1
+- Find it again (usually under other devices>VR-interface)
+- Right click and select "update driver software"
+- Select "Browse my computer for driver software"
+- Select "Let me select from a list of device drivers on my computer"
+- Select libusb-win32 devices
+- Select ANT USB Stick 2, then OK in the warning, then close
+Your USB-trainer is now installed as "ANT USB Stick 2" which works, but perhaps is not a very clear name.
 
+Install option 2
+- Go to the ..\libusb-win32-bin-1.2.6.0\bin folder
+- Start inf-wizard.exe, click next
+- Select "VR-Interface" (which is the USB-device you plugged in again), click next
+- Specify the name for Manufacturer (Tacx) and Device (VR-Interface), click next
+- Store the results in the same folder; this creates a file like VR-Interface.inf
+- Complete the installation
+- Now the USB-trainer is installed as "VR-Interface" (you could have chosen for "Fortius Virtual Trainer")
+- Technically, it is the same as option 1.
 
 # Command line
 USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g] [-H HRM]
