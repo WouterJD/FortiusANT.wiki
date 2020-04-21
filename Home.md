@@ -131,7 +131,7 @@ Install option 2
 - Store the results in the same folder; this creates a file like VR-Interface.inf
 - Complete the installation
 - Now the USB-trainer is installed as "VR-Interface" (you could have chosen for "Fortius Virtual Trainer")
-- Technically, it is the same as option 1.
+- Technically, it is the same as option 1, but especially if you have two ANT sticks and one Tacx Trainer a named device is nicer. The names will only show up in device manager and ExplorANT and have little significance for the end-user.
 
 # Command line
 USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g] [-H HRM]
