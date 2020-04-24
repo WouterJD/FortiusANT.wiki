@@ -64,7 +64,8 @@ For resistance-mode, you can customize the behaviour to your needs.
 - specify the power-level you like. Default is 150/100; you could chose for 200/75.
 
 # Requirements
-- Windows, Linux PC, Macintosh with python 3
+- Windows ([XP](https://github.com/WouterJD/FortiusANT/issues/60#issuecomment-618970728) and higher), Linux PC, Macintosh with python 3
+- Windows without python, using the executable version.
 - ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1004, 0fcf:1008 or 0fcf:1009 should work
 - if Rouvy, Trainer Road, Zwift, etc is used on the same system, a second ANT+ dongle is required
 - Tacx Fortius trainer. So far tested with 1902, 1904, 1932 and 1942 head unit
