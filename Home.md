@@ -36,7 +36,9 @@ Result is Power and conversion to resistance is described above.
 
 ## Abbreviations
 CTP = Cycling Training Program, examples are [Trainer Road](https://www.trainerroad.com/), [Zwift](https://zwift.com/), [Rouvy](https://rouvy.com).
+
 FE = Fitness Equipment, your Tacx Trainer
+
 FE-C = Controllable Fitness Equipment; all Tacx Trainers we deal with are controllable by a CTP
 
 
