@@ -44,11 +44,9 @@ FE-C = Controllable Fitness Equipment; all Tacx Trainers we deal with are contro
 
 
 # Command line
-USAGE: FortiusAnt.py [-h] [-a] [-b BICYCLE] [-d DEBUG] [-f FTP] [-g] [-H HRM]
-                     [-m] [-M] [-n] [-p FACTOR] [P] [-r RESISTANCE] [-s]
+USAGE: FortiusAnt.py [-a] [-d DEBUG] [-g] [-h] [-H HRM] [-m] [-M] [-n] [-p FACTOR] [P] [-s]
 
-Program to broadcast data from USB Tacx Fortius trainer, and to receive
-resistance data for the trainer
+Program to broadcast data from USB Tacx Fortius trainer, and to receive resistance data for the trainer
 
 ## optional arguments:
 Basic
