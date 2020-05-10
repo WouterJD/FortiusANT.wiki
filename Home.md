@@ -139,7 +139,7 @@ In manual mode or normal resistance mode, Up/Down increase/decrease the resistan
 - Windows without python, using the executable version.
 - ANT+ dongle to broadcast data - standard Garmin and Suunto dongles tested. Any dongle with hardware ID 0fcf:1004, 0fcf:1008 or 0fcf:1009 should work
 - if Rouvy, Trainer Road, Zwift, etc is used on the same system, a second ANT+ dongle is required
-- Tacx Fortius trainer. So far tested with 1902, 1904, 1932 and 1942 head unit
+- Tacx trainer. USB-trainers with 1902, 1904, 1932 and 1942 head unit and ANT+ i-Vortex are supported.
 
 # Installation
 ## FortiusANT
