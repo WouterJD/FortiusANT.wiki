@@ -12,18 +12,18 @@ and uses the interface description from [TotalReverse](https://github.com/totalr
 and without their work, FortiusANT would not have existed. Also thanks to [Golden Cheetah](https://github.com/GoldenCheetah/GoldenCheetah/) for iMagic resistance formula's.
 
 # Description
-TrainerRoad or Zwift (CTP=Cycling Training Programs) send commands to the Tacx Fortius (FE=Fitness Equipment) through ANT.
+A CTP (Cycling Training Program) send commands to the FE-C (Controllable Fitness Equipment) through ANT.
 There are two modes: Power- or Ergo-mode and Resistance- or Slope-mode.
 
 ## Resistance
-It is important to understand that an FE only knows 'resistance' which is the torque to turn the braking axle.
+It is important to understand that an FE-C only knows 'resistance' which is the torque to turn the braking axle.
 From physics we know that **power (Watt) = torque (Nm) * speed (km/hr)**.
 For a given resistance, the power required is lineair with the speed (=cadence), provided you do not change gears.
 Also, for a given resistance and cadence, the power required is lineair with the gear-ratio.
 PS> This is especially valid for the older trainers; Tacx i-Vortex can be set natively to a defined Power.
 
 ## Power- or Ergo-mode
-In Powermode the CTP sends the required power to the FE and regardless gear or cadence, the requested power is constant.
+In Powermode the CTP sends the required power to the FE-C and regardless gear or cadence, the requested power is constant.
 FortiusANT calculates the **resistance = power/speed** (with some constants applied).
 Note that, if you change gears and/or cadence, the required power will remain equal because the resistance is adjusted.
 
@@ -33,6 +33,11 @@ FortiusANT must calculate the resistance to be sent to the FE.
 
 The power required to ride up a hill is based upon the given grade with a weight of 90 kg (rider + bike) at a given speed'. Input parameters are grade (from CTP), weight and speed (as measured by FE).
 Result is Power and conversion to resistance is described above.
+
+## Abbreviations
+CTP = Cycling Training Program, examples are [Trainer Road](https://www.trainerroad.com/), [Zwift](https://zwift.com/), [Rouvy](https://rouvy.com).
+FE = Fitness Equipment, your Tacx Trainer
+FE-C = Controllable Fitness Equipment; all Tacx Trainers we deal with are controllable by a CTP
 
 
 
