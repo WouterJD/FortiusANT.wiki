@@ -1,8 +1,19 @@
 # Functional changes:
 
-## Version 2.5
-**to be released
+## Version 3.0 (under development)
+Expected updates:
+- Support Tacx i-Vortex extended with headunit([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+- Grade mode calculation rationalized and -b -f -r removed ([see issue #51](https://github.com/WouterJD/FortiusANT/issues/51))
+- Dongle- and Trainer- implementation improved([see issue #54](https://github.com/WouterJD/FortiusANT/issues/54))
+- CYCPLUS dongle disconnect recovery implemented([see issue #65](https://github.com/WouterJD/FortiusANT/issues/65))
+- Startup messages if no command-line parameters specified at all; suppress with -a.
 
+## Version 2.6
+GUI performance improvement by implementing multi-processing.
+Support Tacx i-Vortex ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+Pedal stroke analysis (command line -A) implemented. ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/48))
+
+## Version 2.5
 PowerMode implemented: if you want to do a ride with Zwift/Rouvy for the entertainment and an interval training with TrainerRoad in that route, specify -P on the commandline. During the interval training (PowerMode) the commands from Zwift/Rouvy (Resistance mode) are ignored.
 
 Powercurve is displayed graphically as number of teeth on the cassette (standard is 10, range = 3 ... 35).
