@@ -1,13 +1,13 @@
 # Functional changes:
 
-## Version 3.0 (under development)
+## Version 3.0 (now being tested)
 Expected updates:
-- Support Tacx i-Vortex extended with headunit([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+- Support Tacx i-Vortex extended with headunit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
 - Grade mode calculation rationalized, modified according [Gribble](https://www.gribble.org/cycling/power_v_speed.html) and -b -f -r removed ([see issue #51](https://github.com/WouterJD/FortiusANT/issues/51))
-- Dongle- and Trainer- implementation improved([see issue #54](https://github.com/WouterJD/FortiusANT/issues/54))
-- Support for Data Page 50 - Wind Resistance([see issue #55](https://github.com/WouterJD/FortiusANT/issues/55))
-- Support for Data Page 51 - Coefficient of Rolling Resistance([see issue #56](https://github.com/WouterJD/FortiusANT/issues/56))
-- CYCPLUS dongle disconnect recovery implemented([see issue #65](https://github.com/WouterJD/FortiusANT/issues/65))
+- Dongle- and Trainer- implementation improved ([see issue #54](https://github.com/WouterJD/FortiusANT/issues/54))
+- Support for Data Page 50 - Wind Resistance ([see issue #55](https://github.com/WouterJD/FortiusANT/issues/55))
+- Support for Data Page 51 - Coefficient of Rolling Resistance ([see issue #56](https://github.com/WouterJD/FortiusANT/issues/56))
+- CYCPLUS dongle disconnect recovery implemented ([see issue #65](https://github.com/WouterJD/FortiusANT/issues/65))
 
 - Startup messages if no command-line parameters specified at all; suppress with -a.
 
