@@ -20,7 +20,8 @@ It is important to understand that an FE-C only knows 'resistance' which is the 
 From physics we know that **power (Watt) = torque (Nm) * speed (km/hr)**.
 For a given resistance, the power required is lineair with the speed (=cadence), provided you do not change gears.
 Also, for a given resistance and cadence, the power required is lineair with the gear-ratio.
-PS> This is especially valid for the older trainers; Tacx i-Vortex can be set natively to a defined Power.
+
+PS. This is especially valid for the older trainers; Tacx i-Vortex can be set natively to a defined Power.
 
 ## Power- or Ergo-mode
 In Powermode the CTP sends the required power to the FE-C and regardless gear or cadence, the requested power is constant.
@@ -28,7 +29,7 @@ FortiusANT calculates the **resistance = power/speed** (with some constants appl
 Note that, if you change gears and/or cadence, the required power will remain equal because the resistance is adjusted.
 
 ## Resistance mode
-In resistance mode, FortuisANT receives the required grade from CTP. Grade may vary from -20% (downhill) to +20% (uphill).
+In resistance mode, FortiusANT receives the required grade from CTP. Grade may vary from -20% (downhill) to +20% (uphill).
 FortiusANT must calculate the resistance to be sent to the FE.
 
 The power required to ride up a hill is based upon the given grade with a weight of 90 kg (rider + bike) at a given speed'. Input parameters are grade (from CTP), weight and speed (as measured by FE).
