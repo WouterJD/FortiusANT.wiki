@@ -11,8 +11,8 @@ FortiusANT is based upon the methods and architecture from [Antifier](https://gi
 and uses the interface description from [TotalReverse](https://github.com/totalreverse/ttyT1941)
 and without their work, FortiusANT would not have existed. Same is valid for [Golden Cheetah](https://github.com/GoldenCheetah/GoldenCheetah/) for i-Magic's resistance formula's and the i-Vortex software interface.
 
-Thanks to [darkpotpot](https://github.com/darkpotpot), [yegorvin](https://github.com/yegorvin)
-and [plundberg](https://github.com/plundberg) for testing the i-Vortex, @yegorvin for testing the iMagic power curve and [ElDonad](https://github.com/ElDonad) for cracking the CYCPLUS dongle issue. Last but not least [mattipee](https://github.com/mattipee) for enthusiasm on programming, correctness and testing as well as valuable github- and vsc-lessons. Of course thanks to all who have reacted and added to FortiusANT improvements.
+Thanks to [darkpotpot](https://github.com/darkpotpot), [iepuzaur](https://github.com/iepuzaur)
+and [plundberg](https://github.com/plundberg) for testing the i-Vortex, [yegorvin](https://github.com/yegorvin) for testing the iMagic power curve and [ElDonad](https://github.com/ElDonad) for cracking the CYCPLUS dongle issue. Last but not least [mattipee](https://github.com/mattipee) for enthusiasm on programming, correctness and testing as well as valuable github- and vsc-lessons. Of course thanks to all who have reacted and added to FortiusANT improvements.
 
 FortiusANT has been improved in 2020's corona era, locked-down@home - sporting@home - programming@home. It shows where github code-sharing and joint effort can bring us; a new and inspiring experience for myself.
 
