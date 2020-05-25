@@ -1,8 +1,11 @@
 # Functional changes:
 
-## Version 3.0 (released May 19th, 2020)
+## Version 3.1 (being tested)
 Expected updates:
 - Support Tacx i-Vortex extended with headunit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+
+## Version 3.0 (released May 19th, 2020)
+Updates:
 - Grade mode calculation rationalized, modified according [Gribble](https://www.gribble.org/cycling/power_v_speed.html) and -b -f -r removed ([see issue #51](https://github.com/WouterJD/FortiusANT/issues/51))
 - Dongle- and Trainer- implementation improved ([see issue #54](https://github.com/WouterJD/FortiusANT/issues/54))
 - Support for Data Page 50 - Wind Resistance ([see issue #55](https://github.com/WouterJD/FortiusANT/issues/55))
