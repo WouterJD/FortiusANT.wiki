@@ -1,7 +1,10 @@
 # Functional changes:
 
-## Version 3.1 (being tested)
+## Version 3.2 (being tested)
 Expected updates:
+- Publish cadence and power through "Speed and Cadence Sensor" and "Bike Power Sensor" profiles ([see issue #79](https://github.com/WouterJD/FortiusANT/issues/79))
+## Version 3.2
+Updates:
 - Support Tacx i-Vortex extended with headunit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
 
 ## Version 3.0 (released May 19th, 2020)
