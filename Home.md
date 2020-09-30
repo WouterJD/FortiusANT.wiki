@@ -188,9 +188,10 @@ Installation**
 - Unzip the file
 
 Uninstall
-**Note however: If your TTS4 software is already installed and registered then that should work. If it isn't, it won't as the registration servers have been switched off. The only software that works without registration is Fortius v2.02.**
-**Never uninstall TTS4 if you have a working registered copy as there is no way to reinstall it and re-register it.**
-**(Thanks to Shaun Murray, @aegisdesign, sept 2020).**
+
+### **Note however: If your TTS4 software is already installed and registered then that should work. If it isn't, it won't as the registration servers have been switched off. The only software that works without registration is Fortius v2.02.**
+### **Never uninstall TTS4 if you have a working registered copy as there is no way to reinstall it and re-register it.**
+### **(Thanks to Shaun Murray, @aegisdesign, sept 2020).**
 
 - Open device manager, right click on the device and click "Uninstall". It may be listed as a "Jungo" device 
 (see http://www.tacxdata.com/files/support/Windows10driverissues.pdf - DO NOT RUN TacxDriversSetup.exe!)
