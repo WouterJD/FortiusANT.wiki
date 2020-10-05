@@ -7,4 +7,4 @@ Version information is in the manual and copied here:
 |----|----|----|
 | 3.a | June, 17th 2020 | First version |
 | 3.b | October 1st, 2020 | First version published |
-| 3.c | October 2nd, 2020 | Only ONE computer is required to rum FortiusANT and a [CTP], two computers are drawn in the pictures to explain the concept. |
+| 3.c | October 2nd, 2020 | Only ONE computer is required to run FortiusANT and a [CTP], two computers are drawn in the pictures to explain the concept. |
