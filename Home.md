@@ -5,6 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.3 (released October 16th, 2020)
+- Operates without ANT+ dongle
 - Runoff did not work (well) since version 3.0. Corrected.
 - command line parameter -u (uphill) introduced
 
