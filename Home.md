@@ -4,6 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes:
 
+## Version 3.* (under development)
+- Minimum resistance (below calibrate value) removed, which causes a Fortius to assist when 25Watt TargetPower is requested. This is useful for athletes with low FTP, e.g. 50Watt. The limit was implemented because this usefulness was not understood when implementing (motor-function seemed undesired).
+
 ## Version 3.3 (released October 16th, 2020)
 - Operates without ANT+ dongle
 - Runoff did not work (well) since version 3.0. Corrected.
@@ -13,7 +16,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Publish cadence and power through "Speed and Cadence Sensor" and "Bike Power Sensor" profiles ([see issue #79](https://github.com/WouterJD/FortiusANT/issues/79))
 
 ## Version 3.1 (released June 8th, 2020)
-- Support Tacx i-Vortex extended with headunit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+- Support Tacx i-Vortex extended with head unit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
 
 ## Version 3.0 (released May 19th, 2020)
 - Grade mode calculation rationalized, modified according [Gribble](https://www.gribble.org/cycling/power_v_speed.html) and -b -f -r removed ([see issue #51](https://github.com/WouterJD/FortiusANT/issues/51))
@@ -36,7 +39,7 @@ Powercurve is displayed graphically as number of teeth on the cassette (standard
 
 Messages are displayed in same font as the measurements, -p Powerfactor no longer displayed.
 
-Before calibrating, "start pedalling" is displayed.
+Before calibrating, "start pedaling" is displayed.
 
 Runoff is improved; crashed and messages were not clear.
 
