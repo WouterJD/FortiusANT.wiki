@@ -11,6 +11,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Operates without ANT+ dongle
 - Runoff did not work (well) since version 3.0. Corrected.
 - command line parameter -u (uphill) introduced
+- Short buffer message (<40) error recovery improved
 
 ## Version 3.2 (released June 14th, 2020)
 - Publish cadence and power through "Speed and Cadence Sensor" and "Bike Power Sensor" profiles ([see issue #79](https://github.com/WouterJD/FortiusANT/issues/79))
