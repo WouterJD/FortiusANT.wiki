@@ -6,6 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ## Version 3.* (under development)
 - Minimum resistance (below calibrate value) removed, which causes a Fortius to assist when 25Watt TargetPower is requested. This is useful for athletes with low FTP, e.g. 50Watt. The limit was implemented because this usefulness was not understood when implementing (motor-function seemed undesired).
+- FortiusANT now works without an AntDongle in the system ([see issue #123](https://github.com/WouterJD/FortiusANT/issues/123))
 
 ## Version 3.3 (released October 16th, 2020)
 - Operates without ANT+ dongle
