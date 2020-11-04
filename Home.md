@@ -4,7 +4,10 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes:
 
-## Version 3.* (under development)
+## Version 3.5 (under development)
+- FortiusANT displays "Fortius Antifier v3.5" in the title. As soon as 3.6 is released the title will be: 
+    `Fortius Antifier v3.5 [version on Github=Fortius Antifier v3.6]`
+  and it is up to the user to download the new version. ([see issue #124](https://github.com/WouterJD/FortiusANT/issues/124))
 
 ## Version 3.4 (released November 3rd, 2020)
 - Minimum resistance (below calibrate value) removed, which causes a Fortius to assist when 25Watt TargetPower is requested. This is useful for athletes with low FTP, e.g. 50Watt. The limit was implemented because this usefulness was not understood when implementing (motor-function seemed undesired).
