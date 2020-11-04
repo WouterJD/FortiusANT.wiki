@@ -5,6 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.5 (under development)
+- Basic resistance implemented as requested ([see issue #119](https://github.com/WouterJD/FortiusANT/issues/119))
 - FortiusANT displays "Fortius Antifier v3.5" in the title. As soon as 3.6 is released the title will be: 
     `Fortius Antifier v3.5 [version on Github=Fortius Antifier v3.6]`
   and it is up to the user to download the new version. ([see issue #124](https://github.com/WouterJD/FortiusANT/issues/124))
