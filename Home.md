@@ -41,9 +41,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Startup messages if no command-line parameters specified at all; suppress with -a.
 
 ## Version 2.6
-GUI performance improvement by implementing multi-processing.
-Support Tacx i-Vortex ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
-Pedal stroke analysis (command line -A) implemented. ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/48))
+- GUI performance improvement by implementing multi-processing.
+- Support Tacx i-Vortex ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
+- Pedal stroke analysis (command line -A) implemented. ([see issue #48](https://github.com/WouterJD/FortiusANT/issues/48))
 
 ## Version 2.5
 PowerMode implemented: if you want to do a ride with Zwift/Rouvy for the entertainment and an interval training with TrainerRoad in that route, specify -P on the commandline. During the interval training (PowerMode) the commands from Zwift/Rouvy (Resistance mode) are ignored.
