@@ -7,7 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ## Version 3.* (under development)
 - Pressing button "long" halts FortiusANT ([see issue #135](https://github.com/WouterJD/FortiusANT/issues/135))
 - WarmUp() routine, before Calibrate() ([see issue #132](https://github.com/WouterJD/FortiusANT/issues/132))
-- TCX is generated that can be imported into SportTracks, TrainingPeaks, Strava, etc. [extended with distance/altitude] ([see issue #125]
+- TCX is generated that can be imported into SportTracks, TrainingPeaks, Strava, etc. [extended with distance/altitude] ([see issue #125](https://github.com/WouterJD/FortiusANT/issues/125))
 - Title ([see issue #999](https://github.com/WouterJD/FortiusANT/issues/999))
 
 
