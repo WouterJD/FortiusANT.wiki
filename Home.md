@@ -11,6 +11,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Pressing button "long" halts FortiusANT ([see issue #135](https://github.com/WouterJD/FortiusANT/issues/135))
 - WarmUp() routine, before Calibrate() ([see issue #132](https://github.com/WouterJD/FortiusANT/issues/132))
 - TCX is generated that can be imported into SportTracks, TrainingPeaks, Strava, etc. [extended with distance/altitude/position] ([see issue #125](https://github.com/WouterJD/FortiusANT/issues/125))
+- When -d32 is specified a JSON file is written with operational data for FortiusANT analysis (-d127 covers the 32)
 
 
 ## Version 3.5 (released November 5th, 2020)
