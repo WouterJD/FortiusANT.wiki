@@ -5,8 +5,12 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.* (under development)
-- When initiating ANTdongle, retry added as suggested by @martin-vi
 - Title ([see issue #999](https://github.com/WouterJD/FortiusANT/issues/999))
+
+## Version 3.7 (released November 18th, 2020)
+- When initiating ANTdongle, retry added as suggested by @martin-vi
+- The logfile shows whether the windows executable or the python version is started
+- Calibration implemented for head unit T1942 ([see issue #144](https://github.com/WouterJD/FortiusANT/issues/144))
 
 ## Version 3.6 (released November 15th, 2020)
 - Manual updated
