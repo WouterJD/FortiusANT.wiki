@@ -5,6 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.* (under development)
+- When initiating ANTdongle, retry added as suggested by @martin-vi
 - Title ([see issue #999](https://github.com/WouterJD/FortiusANT/issues/999))
 
 ## Version 3.6 (released November 15th, 2020)
