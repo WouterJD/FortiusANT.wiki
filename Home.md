@@ -5,6 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.* (under development)
+- Pedal Stroke Analysis timing improved (correcting solution for #104 in version 3.3)
 - Title ([see issue #999](https://github.com/WouterJD/FortiusANT/issues/999))
 
 ## Version 3.7 (released November 18th, 2020)
