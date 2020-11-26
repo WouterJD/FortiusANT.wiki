@@ -5,6 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes:
 
 ## Version 3.9 (under development)
+- Manual update
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 - Command line parameter -G offset/factor (ModifyGrade) introduced; default is 0/1, 4.3/2 for Magnetic Brake
 - Improve powercurve for Tacx Flow (see issues [#143](https://github.com/WouterJD/FortiusANT/issues/143) and [#153](https://github.com/WouterJD/FortiusANT/issues/153))
