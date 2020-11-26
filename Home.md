@@ -4,8 +4,10 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes:
 
-## Version 3.* (under development)
-- Title ([see issue #999](https://github.com/WouterJD/FortiusANT/issues/999))
+## Version 3.9 (under development)
+- Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
+- Command line parameter -G offset/factor (ModifyGrade) introduced; default is 0/1, 4.3/2 for Magnetic Brake
+- Improve powercurve for Tacx Flow (see issues [#143](https://github.com/WouterJD/FortiusANT/issues/143) and [#153](https://github.com/WouterJD/FortiusANT/issues/153))
 
 ## Version 3.8 (released November 19th, 2020)
 - Pedal Stroke Analysis timing improved (correcting solution for #104 in version 3.3)
