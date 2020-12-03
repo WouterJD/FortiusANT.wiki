@@ -7,6 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ## Version 3.9 (under development)
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
+- Magnetic brake power curve formula implemented
 
 ## Version 3.8 (released November 19th, 2020)
 - Pedal Stroke Analysis timing improved (correcting solution for #104 in version 3.3)
