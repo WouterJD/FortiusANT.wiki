@@ -6,6 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ## Version 3.9 (under development)
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
+For Magnetic Brake (flow, magic) 14 distinct steps are implemented for TargetPower 0...650
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
 - Magnetic brake power curve formula implemented
 
