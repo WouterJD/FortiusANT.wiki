@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 3.9 (under development)
+## Version 3.9 (under development, test)
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
 - Magnetic brake power curve formula implemented, see manual
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
