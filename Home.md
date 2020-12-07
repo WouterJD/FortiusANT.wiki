@@ -2,7 +2,7 @@
 Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/blob/master/supportfiles/FortiusANTUserManual.pdf)
 (version information is in the manual).
 
-# Functional changes:
+# Functional changes and release notes:
 
 ## Version 3.9 (under development)
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
