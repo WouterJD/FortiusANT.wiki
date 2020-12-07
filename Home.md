@@ -13,7 +13,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 For Magnetic Brake (flow, magic) 14 distinct steps are implemented for TargetPower 0...650
 
 Note:
-"Unable to set default locale: 'unsupported locale setting'" may be given at program startup, which may be caused by the wx-library.
+"Unable to set default locale: 'unsupported locale setting'" may be given at program startup, which may be caused by the wx-library. This can be ignored.
 
 ## Version 3.8 (released November 19th, 2020)
 - Pedal Stroke Analysis timing improved (correcting solution for #104 in version 3.3)
