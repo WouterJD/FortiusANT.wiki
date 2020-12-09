@@ -4,11 +4,11 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 3.9 (under development, test)
+## Version 3.9.d (under development, test)
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
 - Magnetic brake power curve formula implemented, see manual
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
-- Command line parameter -G (GradeAdjust) introduced; 10% for Magnetic Brake
+- Command line parameter -G (GradeAdjust) introduced, see manual
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 For Magnetic Brake (flow, magic) 14 distinct steps are implemented for TargetPower 0...650
 
