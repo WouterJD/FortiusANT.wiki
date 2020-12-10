@@ -11,6 +11,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
 - Command line parameter -D (antDeviceID) introduced, see manual
 - Command line parameter -G (GradeAdjust) introduced, see manual
+- Command line parameter -p (power factor) is defined as a percentage to be consistent with -G.
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 - Command line parameter -u (uphill) dropped; -G/0 can be used
 - For Magnetic Brake (flow, magic) 14 distinct steps are implemented for TargetPower 0...650
