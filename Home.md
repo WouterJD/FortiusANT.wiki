@@ -9,6 +9,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - FortiusAnt automatically discovers that a Magnetic Brake is used on the "new" head unit.
 - Magnetic brake power curve formula implemented, see manual
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
+- Command line parameter -D (antDeviceID) introduced, see manual
 - Command line parameter -G (GradeAdjust) introduced, see manual
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 - Command line parameter -u (uphill) dropped; -G/0 can be used
