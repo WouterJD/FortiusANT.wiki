@@ -6,6 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ## Version 3.9.d (under development, test)
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
+- FortiusAnt automatically discovers that a Magnetic Brake is used on the "new" head unit.
 - Magnetic brake power curve formula implemented, see manual
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
 - Command line parameter -G (GradeAdjust) introduced, see manual
