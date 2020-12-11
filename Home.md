@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 4.0 (under development, test)
+## Version 4.0 (released December 11th, 2020)
 
 A special occasion, to celebrate with a major release number! We have had an intense period of development guided by @switchabl and @cyclingflow where @bikebeppe64, @mikeherriman, @mk2mark and @jurgen-iflow assisted with testing to get the Flow/Magic trainer correctly integrated. We are convinced we have a good implementation to Zwift/Rouvy/Trainer Road/etc with a "Magnetic Brake on new USB head unit".
 
@@ -19,6 +19,7 @@ The new release contains the following elements; more info in the manual.
 - Command line parameter -p (power factor) is defined as a percentage to be consistent with -G.
 - Command line parameter -r (resistance) introduced; TargetPower is directly sent to brake for test-purpose
 - Command line parameter -u (uphill) dropped; -G/0 can be used
+- Calibration messages improved to avoid pedalling during calibration
 
 Note:
 "Unable to set default locale: 'unsupported locale setting'" may be given at program startup, which may be caused by the wx-library. This can be ignored.
