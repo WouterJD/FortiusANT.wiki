@@ -4,6 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+## Version 4.1 (development in branch #121)
+- ANT Remote Control Support ([see issue #121](https://github.com/WouterJD/FortiusANT/issues/121)); UP / SELECT / DOWN button can be used to replace head unit buttons Up / OK / Down.
+
 ## Version 4.0 (released December 11th, 2020)
 
 A special occasion, to celebrate with a major release number! We have had an intense period of development guided by @switchabl and @cyclingflow where @bikebeppe64, @mikeherriman, @mk2mark and @jurgen-iflow assisted with testing to get the Flow/Magic trainer correctly integrated. We are convinced we have a good implementation to Zwift/Rouvy/Trainer Road/etc with a "Magnetic Brake on new USB head unit".
