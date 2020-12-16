@@ -4,7 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 4.1 (development in branch #121)
+## Version 4.1 (development in branch #121, #147)
+- Improve run-off procedure ([see issue #147](https://github.com/WouterJD/FortiusANT/issues/147)); runoff procedure structured and parameterized.
+- Ignore head unit buttons ([see issue #164](https://github.com/WouterJD/FortiusANT/issues/164)); main window can only be closed from GUI.
 - ANT Remote Control Support ([see issue #121](https://github.com/WouterJD/FortiusANT/issues/121)); UP / SELECT / DOWN button can be used to replace head unit buttons Up / OK / Down.
 
 ## Version 4.0 (released December 11th, 2020)
