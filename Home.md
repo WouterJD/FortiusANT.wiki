@@ -16,7 +16,7 @@ A special occasion, to celebrate with a major release number! We have had an int
 The new release contains the following elements; more info in the manual.
 - Speedscale = 289.75; see [@switchable's comment](https://github.com/WouterJD/FortiusANT/issues/153#issuecomment-736090346)
 - FortiusAnt automatically discovers that a Magnetic Brake is used on the "new" head unit.
-- Magnetic brake power curve formula implemented, see manual.
+- Magnetic brake power curve formula implemented, see manual. (see issues [#143](https://github.com/WouterJD/FortiusANT/issues/143) and [#153](https://github.com/WouterJD/FortiusANT/issues/153))
 - For Magnetic Brake (flow, magic) 14 distinct steps are implemented for TargetPower 0...650 in direct testmode (-r flag)
 - Command line parameter -c (Calibrate Rolling Resistance) introduced, see manual
 - Command line parameter -D (antDeviceID) introduced, see manual
