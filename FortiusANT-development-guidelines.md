@@ -3,8 +3,19 @@ If code is proposed through PR's it would be nice to maintain these same guideli
 
 ## Editor
 
-- No tabs, only spaces
-- 4-space insert
+- Convert tabs to spaces
+- One tab = 4-spaces
+
+It depends what editor you use how this is set.
+
+In Visual Studio Code:
+- File, Preferences, Settings
+- tab Workspace
+- search for tabSize
+- Detect indentation = true
+- tabSize = 4
+
+
 
 ## Comment
 
@@ -20,6 +31,8 @@ Even though following code may be perfectly correct,
 without comment and because of multiple nesting it's difficult to understand.
 
 At first, comment is required to explain the what/why of the code (see above).
+
+Also, since the purpose of the code is not explained, it is impossible to detect an error without reverse engineering the code and the context.
 
     def f(val,bits):
         if val>>(bits-1) == 1: 
@@ -42,7 +55,7 @@ Even with
 
     sunday=1 and january=1,
 
-are not the same (for the reader):
+the following are not the same (in the eye of the reader):
 
     array[sunday], array[january] and array[1]
 
