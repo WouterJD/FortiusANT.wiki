@@ -51,11 +51,13 @@ And if constructs are repeatably used, make a function to encapsulate complexity
 this kind of code makes it difficult to find the error as present in the previous example.
 
 ## Do not use constants in code
-Even with
+Instead of:
 
-    sunday=1 and january=1,
+    array[1]
 
-the following are not the same (in the eye of the reader):
+The code should be
 
-    array[sunday], array[january] and array[1]
+    sunday=1 
+    array[sunday]
 
+Because `array[sunday]` is not the same as `array[1]` (in the eye of the reader):
