@@ -1,5 +1,3 @@
-# FortiusANT development guidelines
-
 When developing FortiusANT, the following guidelines were followed.
 If code is proposed through PR's it would be nice to maintain these same guidelines.
 
