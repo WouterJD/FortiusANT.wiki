@@ -15,8 +15,6 @@ In Visual Studio Code:
 - Detect indentation = true
 - tabSize = 4
 
-
-
 ## Comment
 
 Comment serves to explain **what and why**, where the code itself details the **how**.
@@ -61,3 +59,35 @@ The code should be
     array[sunday]
 
 Because `array[sunday]` is not the same as `array[1]` (in the eye of the reader):
+
+## New lines
+
+newlines are an issue when working on windows (CR-LF) and unix (LF) and this can be resolved as described in https://git-scm.com/docs/gitattributes#_text
+
+The .gitattributes text-file in the root of your working-directory takes care of the normalization:
+
+    # Set the default behavior, in case people don't have core.autocrlf set.
+    * text=auto
+
+    # Declare files that will always have CRLF line endings on checkout.
+    *.bat text eol=crlf
+
+**2020-12-23 This .gitattributes file is not yet published on github to avoid issues with active branches.**
+
+Click [here](https://github.com/WouterJD/FortiusANT/blob/master/.gitattributes) to see the file in the master branch.
+
+If this .gitattributes file DOES NOT exist in your branch, proceed as follows (see https://git-scm.com/docs/gitattributes#_effects paragraph 'From a clean working directory:'):
+- Check-in all code to github, so that you have a clean working directory
+- Create .gitattributes in your working-directory with the contents as described above
+
+From a clean working directory:
+
+    $ git add --renormalize .
+    $ git status        # Show files that will be normalized
+    $ git commit -m "Introduce end-of-line normalization"
+after this, your branch is normalized and you can proceed development.
+
+**Note**:
+If you have a branch that is created before .gitattributes was added to master
+AND If .gitattributes is created on master, but not on your branch or vice-versa,
+there will be many changes where the newlines are not equal.
