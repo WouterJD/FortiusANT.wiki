@@ -4,12 +4,14 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 4.1 (released December 24th, 2020)
+## Version 4.1.1 (released December 24th, 2020)
 - Correctly handle T1942/T1946 combi ([see issue #173](https://github.com/WouterJD/FortiusANT/issues/173)).
 - Implement bluetooth support - tested with Zwift ([see issue #103](https://github.com/WouterJD/FortiusANT/issues/103)).
 - Improve run-off procedure ([see issue #147](https://github.com/WouterJD/FortiusANT/issues/147)); runoff procedure structured and parameterized.
 - Ignore head unit buttons ([see issue #164](https://github.com/WouterJD/FortiusANT/issues/164)); main window can only be closed from GUI.
 - ANT Remote Control Support ([see issue #121](https://github.com/WouterJD/FortiusANT/issues/121)); UP / SELECT / DOWN button can be used to replace head unit buttons Up / OK / Down.
+
+.1 FortiusANT can operate without ANTdongle if -b is specified; of course then no ANT-devices can be broadcasted or paired
 
 ## Version 4.0 (released December 11th, 2020)
 
