@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 4.1 (test in PR #103-Implement-Bluetooth-Support)
+## Version 4.1 (released December 24th, 2020)
 - Correctly handle T1942/T1946 combi ([see issue #173](https://github.com/WouterJD/FortiusANT/issues/173)).
 - Implement bluetooth support - tested with Zwift ([see issue #103](https://github.com/WouterJD/FortiusANT/issues/103)).
 - Improve run-off procedure ([see issue #147](https://github.com/WouterJD/FortiusANT/issues/147)); runoff procedure structured and parameterized.
