@@ -4,14 +4,24 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-## Version 4.1.1 (released December 24th, 2020)
+## Version 5.0 (released January 4th, 2021)
+
+Best whishes to you all and a lot of fun using your "old" Tacx Trainer.
+
+We make a great start of this new year with a major release number! After an intense period of development by @switchabl resulting in support for Tacx Bushido and Tacx Genius. Thanks to all who contributed to get the ANT Tacx trainers operational!
+
+Implemented issues:
+- Support for Bushido T1981 brake ([see issue #117](https://github.com/WouterJD/FortiusANT/issues/117)).
+- Support for Genius T2021 brake ([see issue #101](https://github.com/WouterJD/FortiusANT/issues/101)).
+
+### Version 4.1.1 (released December 24th, 2020)
 - Correctly handle T1942/T1946 combi ([see issue #173](https://github.com/WouterJD/FortiusANT/issues/173)).
-- Implement bluetooth support - tested with Zwift ([see issue #103](https://github.com/WouterJD/FortiusANT/issues/103)).
+- Implement bluetooth support - tested with Zwift. **Thanks to @marcoveeneman** ([see issue #103](https://github.com/WouterJD/FortiusANT/issues/103)).
 - Improve run-off procedure ([see issue #147](https://github.com/WouterJD/FortiusANT/issues/147)); runoff procedure structured and parameterized.
 - Ignore head unit buttons ([see issue #164](https://github.com/WouterJD/FortiusANT/issues/164)); main window can only be closed from GUI.
 - ANT Remote Control Support ([see issue #121](https://github.com/WouterJD/FortiusANT/issues/121)); UP / SELECT / DOWN button can be used to replace head unit buttons Up / OK / Down.
 
-.1 FortiusANT can operate without ANTdongle if -b is specified; of course then no ANT-devices can be broadcasted or paired
+- FortiusANT can operate without ANTdongle if -b is specified; of course then no ANT-devices can be broadcasted or paired
 
 ## Version 4.0 (released December 11th, 2020)
 
@@ -33,16 +43,16 @@ The new release contains the following elements; more info in the manual.
 Note:
 "Unable to set default locale: 'unsupported locale setting'" may be given at program startup, which may be caused by the wx-library. This can be ignored.
 
-## Version 3.8 (released November 19th, 2020)
+### Version 3.8 (released November 19th, 2020)
 - Pedal Stroke Analysis timing improved (correcting solution for #104 in version 3.3)
 - JSON file contains PedalEcho and PedalCycle
 
-## Version 3.7 (released November 18th, 2020)
+### Version 3.7 (released November 18th, 2020)
 - When initiating ANTdongle, retry added as suggested by @martin-vi
 - The logfile shows whether the windows executable or the python version is started
 - Calibration implemented for head unit T1942 ([see issue #144](https://github.com/WouterJD/FortiusANT/issues/144))
 
-## Version 3.6 (released November 15th, 2020)
+### Version 3.6 (released November 15th, 2020)
 - Manual updated
 - Pressing button "long" halts FortiusANT ([see issue #135](https://github.com/WouterJD/FortiusANT/issues/135))
 - WarmUp() routine, before Calibrate() ([see issue #132](https://github.com/WouterJD/FortiusANT/issues/132))
@@ -51,28 +61,28 @@ Note:
 - ANT messages were not nicely sent every 250ms, sometimes 500ms
 
 
-## Version 3.5 (released November 5th, 2020)
+### Version 3.5 (released November 5th, 2020)
 - Basic resistance implemented as requested ([see issue #119](https://github.com/WouterJD/FortiusANT/issues/119))
 - FortiusANT displays "Fortius Antifier v3.5" in the title. As soon as 3.6 is released the title will be: 
     `Fortius Antifier v3.5 [version on Github=Fortius Antifier v3.6]`
   and it is up to the user to download the new version. ([see issue #124](https://github.com/WouterJD/FortiusANT/issues/124))
 - In manual mode, a TCX is generated that can be imported into SportTracks, TrainingPeaks, Strava, etc. ([see issue #125](https://github.com/WouterJD/FortiusANT/issues/125))
 
-## Version 3.4 (released November 3rd, 2020)
+### Version 3.4 (released November 3rd, 2020)
 - Minimum resistance (below calibrate value) removed, which causes a Fortius to assist when 25Watt TargetPower is requested. This is useful for athletes with low FTP, e.g. 50Watt. The limit was implemented because this usefulness was not understood when implementing (motor-function seemed undesired).
 - Adjust virtual flywheel according to virtual gearbox ([see issue #118](https://github.com/WouterJD/FortiusANT/issues/118))
 - FortiusANT now works without an AntDongle in the system ([see issue #123](https://github.com/WouterJD/FortiusANT/issues/123))
 
-## Version 3.3 (released October 16th, 2020)
+### Version 3.3 (released October 16th, 2020)
 - Operates without ANT+ dongle
 - Runoff did not work (well) since version 3.0. Corrected.
 - Command line parameter -u (uphill) introduced ([see issue #114](https://github.com/WouterJD/FortiusANT/issues/114))
 - Short buffer message (<40) error recovery improved ([see issue #104](https://github.com/WouterJD/FortiusANT/issues/104))
 
-## Version 3.2 (released June 14th, 2020)
+### Version 3.2 (released June 14th, 2020)
 - Publish cadence and power through "Speed and Cadence Sensor" and "Bike Power Sensor" profiles ([see issue #79](https://github.com/WouterJD/FortiusANT/issues/79))
 
-## Version 3.1 (released June 8th, 2020)
+### Version 3.1 (released June 8th, 2020)
 - Support Tacx i-Vortex extended with head unit ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
 
 ## Version 3.0 (released May 19th, 2020)
@@ -84,12 +94,12 @@ Note:
 
 - Startup messages if no command-line parameters specified at all; suppress with -a.
 
-## Version 2.6
+### Version 2.6
 - GUI performance improvement by implementing multi-processing.
 - Support Tacx i-Vortex ([see issue #46](https://github.com/WouterJD/FortiusANT/issues/46))
 - Pedal stroke analysis (command line -A) implemented. ([see issue #48](https://github.com/WouterJD/FortiusANT/issues/48))
 
-## Version 2.5
+### Version 2.5
 PowerMode implemented: if you want to do a ride with Zwift/Rouvy for the entertainment and an interval training with TrainerRoad in that route, specify -P on the commandline. During the interval training (PowerMode) the commands from Zwift/Rouvy (Resistance mode) are ignored.
 
 Powercurve is displayed graphically as number of teeth on the cassette (standard is 10, range = 3 ... 35).
@@ -100,13 +110,13 @@ Before calibrating, "start pedaling" is displayed.
 
 Runoff is improved; crashed and messages were not clear.
 
-## Version 2.4
+### Version 2.4
 2020-03-29 Powercurve can be adjusted runtime, see [wiki](https://github.com/WouterJD/FortiusANT/wiki/The-FortiusANT's-powercurve#digital-gearbox)
 
 2020-03-29 Loadable firmware is in same folder as .py or .exe for consistency
 
 
-## Version 2.3
+### Version 2.3
 Published with the following changes:
 
 2020-03-23 Short received buffer for "Fortius Solid Blue" (48 bytes interface) supported 
@@ -116,7 +126,7 @@ Published with the following changes:
 2020-02-26 Multiple dongles supported correctly
 
 
-## Version 2.2
+### Version 2.2
 Published with the following changes:
 
 2020-02-10 Speed and Cadence Sensor code samples added
@@ -127,5 +137,5 @@ Published with the following changes:
 
 2020-01-29 ExplorANT created.
 
-# Technical changes:
+### Technical changes:
 Are documented in the individual python modules.
