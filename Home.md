@@ -4,6 +4,14 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 5.1 (work in progress)
+- CTRL, PWR, FE, HRM interleave, Eventcount and Rollover improved
+- Bluetooth; location of ./node directory improved (not longer dependant of current path)
+- T1942 head unit: .hex files location improved (not longer dependant of current path)
+- User is notified on the console when ANT/BLE is activated/deactivated; between these two messages a CTP can pair with FortiusAnt
+- lib_programname added to requirements
+- -t Motorbrake for Fortius trainers that do not return the motorbrake message
+
 ## Version 5.0 (released January 4th, 2021)
 
 Best whishes to you all and a lot of fun using your "old" Tacx Trainer.
