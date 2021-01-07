@@ -13,6 +13,8 @@ Some quality improvements:
 - User is notified on the console when ANT/BLE is activated/deactivated; between these two messages a CTP can pair with FortiusAnt
 - -t Motorbrake for Fortius trainers that do not return the motorbrake message
 
+- and because many people asked for it: settings can be modified interactively and stored in a json-file
+
 ## Version 5.0 (released January 4th, 2021)
 
 Best whishes to you all and a lot of fun using your "old" Tacx Trainer.
