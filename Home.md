@@ -13,7 +13,8 @@ Some quality improvements:
 - User is notified on the console when ANT/BLE is activated/deactivated; between these two messages a CTP can pair with FortiusAnt
 - -t Motorbrake for Fortius trainers that do not return the motorbrake message
 
-- and because many people asked for it: settings can be modified interactively and stored in a json-file
+- and because many people asked for it: settings can be modified interactively and stored in a json-file.
+All parameters can be modified and stored, for some parameters FortiusAnt must be restarted. The data in the json-file takes preference over the command-line.
 
 ## Version 5.0 (released January 4th, 2021)
 
