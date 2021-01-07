@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 5.1 (work in progress)
+### Version 5.1 (test II available for evaluation)
 Some quality improvements:
 - CTRL, PWR, FE, HRM interleave, Eventcount and Rollover improved
 - Bluetooth; location of ./node directory improved (not longer dependant of current path)
