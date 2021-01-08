@@ -14,7 +14,7 @@ Some quality improvements:
 - -t Motorbrake for Fortius trainers that do not return the motorbrake message
 
 - and because many people asked for it: settings can be modified interactively and stored in a json-file.
-All parameters can be modified and stored, for some parameters FortiusAnt must be restarted. The data in the json-file takes preference over the command-line.
+All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
 
 ## Version 5.0 (released January 4th, 2021)
 
