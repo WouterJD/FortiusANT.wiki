@@ -5,6 +5,12 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 5.1 (test II available for evaluation)
+Functional changes:
+- and because many people asked for it: settings can be modified interactively and stored in a json-file.
+All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
+- font/rear changing ([see issue #120](https://github.com/WouterJD/FortiusANT/issues/120)).
+- power changing from headunit ([see issue #195](https://github.com/WouterJD/FortiusANT/issues/195)).
+
 Some quality improvements:
 - CTRL, PWR, FE, HRM interleave, Eventcount and Rollover improved
 - Bluetooth; location of ./node directory improved (not longer dependant of current path)
@@ -12,9 +18,6 @@ Some quality improvements:
 - lib_programname added to requirements (related to previous two)
 - User is notified on the console when ANT/BLE is activated/deactivated; between these two messages a CTP can pair with FortiusAnt
 - -t Motorbrake for Fortius trainers that do not return the motorbrake message
-
-- and because many people asked for it: settings can be modified interactively and stored in a json-file.
-All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
 
 ## Version 5.0 (released January 4th, 2021)
 
