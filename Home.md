@@ -12,7 +12,7 @@ All parameters can be modified and stored, for some parameters FortiusAnt must b
 - power changing from headunit ([see issue #195](https://github.com/WouterJD/FortiusANT/issues/195)).
 
 Some quality improvements:
-- Motor brake version message handling improved ([see issues #201](https://github.com/WouterJD/FortiusANT/issues/201) and [#173](https://github.com/WouterJD/FortiusANT/issues/173))
+- Motor brake version message handling improved ([see issues #201](https://github.com/WouterJD/FortiusANT/issues/201) and [#173](https://github.com/WouterJD/FortiusANT/issues/173)). The message "FortiusAnt applies the [MotorBrake | MagneticBrake] power curve" is given at initialization.
 - CTRL, PWR, FE, HRM interleave, Eventcount and Rollover improved
 - Bluetooth; location of ./node directory improved (not longer dependant of current path)
 - T1942 head unit: .hex files location improved (not longer dependant of current path)
