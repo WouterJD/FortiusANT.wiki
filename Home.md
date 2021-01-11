@@ -8,7 +8,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 Functional changes:
 - and because many people asked for it: settings can be modified interactively and stored in a json-file.
 All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
-- font/rear changing ([see issue #120](https://github.com/WouterJD/FortiusANT/issues/120)).
+- font/rear changing ([see issue #120](https://github.com/WouterJD/FortiusANT/issues/120)); Up/Down = rear change, Cancel = front change, Enter = reset.
 - power changing from headunit ([see issue #195](https://github.com/WouterJD/FortiusANT/issues/195)).
 
 Some quality improvements:
