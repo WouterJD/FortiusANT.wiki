@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 5.1 (test III will be made available for evaluation soon)
+### Version 5.1 (test III available for evaluation Jan 11, 2021)
 Functional changes:
 - because many people asked for it: settings can be modified interactively and stored in a json-file.
 All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
