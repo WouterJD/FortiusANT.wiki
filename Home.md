@@ -6,7 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ### Version 5.1 (test IV available for evaluation Jan 12th, 2021)
 Test V:
-- Calibration skipped when recovering from ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
+- Calibration skipped when recovering from CYCplus ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
 
 Test IV:
 - Power issue resolved in Grademode
