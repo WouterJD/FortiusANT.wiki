@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 5.1 (test IV available for evaluation Jan 12th, 2021)
+### Version 5.1 (test V available for evaluation Jan 18th, 2021)
 Test V:
 - Calibration skipped when recovering from CYCplus ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
 - Cassette sprocket size was not displayed correctly in some cases, corrected
