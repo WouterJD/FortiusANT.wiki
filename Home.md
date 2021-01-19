@@ -4,7 +4,10 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 5.1 (test V available for evaluation Jan 18th, 2021)
+### Version 5.1 (test VI available for evaluation Jan 19th, 2021)
+Test VI:
+- PowerFactor range extended to 50% ... 150% ([see issue #210](https://github.com/WouterJD/FortiusANT/issues/210)).
+
 Test V:
 - Calibration skipped when recovering from CYCplus ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
 - Cassette sprocket size was not displayed correctly in some cases, corrected
