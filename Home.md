@@ -5,17 +5,6 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 5.1 (released Jan 21st, 2021)
-Test VI:
-- PowerFactor range extended to 50% ... 150% ([see issue #210](https://github.com/WouterJD/FortiusANT/issues/210)).
-
-Test V:
-- Calibration skipped when recovering from CYCplus ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
-- Cassette sprocket size was not displayed correctly in some cases, corrected
-
-Test IV:
-- Power issue resolved in Grademode
-- Virtual gearbox calculation adjusted (outside cassette boundary)
-
 Functional changes:
 - because many people asked for it: settings can be modified interactively and stored in a json-file.
 All parameters can be modified and stored, for some parameters FortiusAnt must be restarted (which can be postponed or done immediatly). The data in the json-file takes preference over the command-line.
@@ -30,6 +19,11 @@ Some quality improvements:
 - lib_programname added to requirements (related to previous two)
 - User is notified on the console when ANT/BLE is activated/deactivated; between these two messages a CTP can pair with FortiusAnt
 - -t Motorbrake for Fortius trainers that do not return the motorbrake message
+- PowerFactor range extended to 50% ... 150% ([see issue #210](https://github.com/WouterJD/FortiusANT/issues/210)).
+- Calibration skipped when recovering from CYCplus ANTdongle issue ([see issue #202](https://github.com/WouterJD/FortiusANT/issues/202)).
+- Cassette sprocket size was not displayed correctly in some cases, corrected
+- Power issue resolved in Grademode
+- Virtual gearbox calculation adjusted (outside cassette boundary)
 
 ## Version 5.0 (released January 4th, 2021)
 
