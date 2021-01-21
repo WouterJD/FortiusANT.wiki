@@ -11,7 +11,7 @@ All parameters can be modified and stored, for some parameters FortiusAnt must b
 - font/rear changing ([see issue #120](https://github.com/WouterJD/FortiusANT/issues/120)); Up/Down = rear change, Cancel = front change, Enter = reset.
 - power changing from headunit ([see issue #195](https://github.com/WouterJD/FortiusANT/issues/195)).
 
-Some quality improvements:
+Quality improvements:
 - Motor brake version message handling improved ([see issues #201](https://github.com/WouterJD/FortiusANT/issues/201) and [#173](https://github.com/WouterJD/FortiusANT/issues/173)). The message "FortiusAnt applies the [MotorBrake | MagneticBrake] power curve" is given at initialization.
 - CTRL, PWR, FE, HRM interleave, Eventcount and Rollover improved
 - Bluetooth; location of ./node directory improved (not longer dependant of current path)
