@@ -4,6 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 5.2 (in development)
+- random UI-crashes resolved ([see issue #216](https://github.com/WouterJD/FortiusANT/issues/216)).
+
 ### Version 5.1 (released Jan 21st, 2021)
 Functional changes:
 - because many people asked for it: settings can be modified interactively and stored in a json-file.
