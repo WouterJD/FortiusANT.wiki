@@ -6,7 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ### Version 5.2 (released Feb 4th, 2021)
 - Fortius calibration was nicely done but the measured value was not used; now it is. Please rerun your FTP-test.
-- During calibration, the cadence meter shows the countdown (120 ... 0) which is now reflected by the title ("Calibration countdown").
+- During calibration, the cadence meter shows the countdown (120 ... 0) now reflected by the title ("Calibration countdown").
 - Added: Github Help button and Sponsor button ([see issue #189](https://github.com/WouterJD/FortiusANT/issues/189)).
 - Random UI-crashes (on raspberry) resolved ([see issue #216](https://github.com/WouterJD/FortiusANT/issues/216)).
 - Fix ANT command status response (page 71) ([see issue #222](https://github.com/WouterJD/FortiusANT/issues/222)).
