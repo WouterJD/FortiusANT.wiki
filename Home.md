@@ -4,6 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 5.2 (released Feb 11th, 2021)
+- Manual updated to current status, section "Windows Quickstart" added
+
 ### Version 5.2 (released Feb 4th, 2021)
 - Fortius calibration was nicely done but the measured value was not used; now it is. Please rerun your FTP-test.
 - During calibration, the cadence meter shows the countdown (120 ... 0) now reflected by the title ("Calibration countdown").
