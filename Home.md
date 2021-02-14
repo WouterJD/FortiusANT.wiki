@@ -5,6 +5,20 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 5.3 (under development)
+[see PR #252](https://github.com/WouterJD/FortiusANT/pull/252) with several small improvements for Tacx Vortex:
+- improve reliability of switching HU to PC-mode: keep sending mode switch command whenever the
+  wrong mode is detected (e.g. first command gets lost, HU was turned off and on again)
+- send keep-alive page every 10s (like TTS4) instead of every 0.25s; should be more than enough
+  (head unit only turns off after 3 minutes)
+- handle and display brake errors/warnings
+- improve debug output for Vortex pages (now consistent with Genius and Bushido output)
+- disable time-out for pairing to the brake
+- replace "i-Vortex" with "Vortex" everywhere for consistency:
+  i-Vortex is just the T2170 bundle, but older T1960/T1965 bundles should work just
+  as well
+- minor code clean-up
+
+
 [see PR #254](https://github.com/WouterJD/FortiusANT/pull/254):
 - Only apply `-a -g -H0 -A` if no CLI arguments are given _and_ no json file was loaded
 - With the patch, pairing of the Genius or Vortex+HU for me is consistently immediate with ANTUSB-m and < 5s with older ANTUSB2
