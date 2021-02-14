@@ -4,6 +4,13 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 5.3 (under development)
+[see PR #254](https://github.com/WouterJD/FortiusANT/pull/254):
+- Only apply `-a -g -H0 -A` if no CLI arguments are given _and_ no json file was loaded
+- With the patch, pairing of the Genius or Vortex+HU for me is consistently immediate with ANTUSB-m and < 5s with older ANTUSB2
+- Always show the lower part of the welcome message
+- Fixed calls to `close` for the json file (parentheses are required since Python 3, otherwise it does nothing)
+
 ### Version 5.2 (released Feb 11th, 2021)
 - Manual updated to current status, section "Windows Quickstart" added
 
