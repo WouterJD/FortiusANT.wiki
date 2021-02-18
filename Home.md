@@ -5,7 +5,10 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 5.3 (under development)
-[see PR #252](https://github.com/WouterJD/FortiusANT/pull/252) with several small improvements for Tacx Vortex:
+Small updates:
+- ANTdongle released when ending FortiusANT ([see issue #203](https://github.com/WouterJD/FortiusANT/issues/203)).
+
+Several small improvements for Tacx Vortex [see PR #252](https://github.com/WouterJD/FortiusANT/pull/252).
 - improve reliability of switching HU to PC-mode: keep sending mode switch command whenever the
   wrong mode is detected (e.g. first command gets lost, HU was turned off and on again)
 - send keep-alive page every 10s (like TTS4) instead of every 0.25s; should be more than enough
