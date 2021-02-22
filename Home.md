@@ -7,6 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ### Version 5.3 (under development)
 Small updates:
 - ANTdongle released when ending FortiusANT ([see issue #203](https://github.com/WouterJD/FortiusANT/issues/203)).
+- FortiusANT ID's made dynamic with -B flag ([see issue #260](https://github.com/WouterJD/FortiusANT/issues/260)).
 - homeTrainer option added, which is a variant to the manual power mode. Instead of +/- 10 Watt, the buttons +/- 10%.
 - Power displayed during calibration
 - Pedal Stroke Analysis graphics improved by improving the ANT-loop (less timeout)
