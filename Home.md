@@ -8,6 +8,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 Small updates:
 - ANTdongle released when ending FortiusANT ([see issue #203](https://github.com/WouterJD/FortiusANT/issues/203)).
 - Power displayed during calibration
+- Pedal Stroke Analysis graphics improved by improving the ANT-loop (less timeout)
 
 Several small improvements for Tacx Vortex [see PR #252](https://github.com/WouterJD/FortiusANT/pull/252).
 - improve reliability of switching HU to PC-mode: keep sending mode switch command whenever the
