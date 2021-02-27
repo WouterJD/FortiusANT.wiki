@@ -9,10 +9,10 @@ Small updates:
 - ANTdongle released when ending FortiusANT ([see issue #203](https://github.com/WouterJD/FortiusANT/issues/203)).
 - BLE error recovery on startup improved.
 - FortiusANT ID's made dynamic with -B flag ([see issue #260](https://github.com/WouterJD/FortiusANT/issues/260)).
+- GUI is disabled automatically if wxPython is not installed.
 - homeTrainer option added, which is a variant to the manual power mode. Instead of +/- 10 Watt, the buttons +/- 10%.
 - Power displayed during calibration
 - Pedal Stroke Analysis graphics improved by improving the ANT-loop (less timeout)
-- If wxPython is not installed, GUI is disabled automatically
 
 Several small improvements for Tacx Vortex [see PR #252](https://github.com/WouterJD/FortiusANT/pull/252).
 - improve reliability of switching HU to PC-mode: keep sending mode switch command whenever the
