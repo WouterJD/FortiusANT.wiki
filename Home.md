@@ -9,6 +9,7 @@ Raspberry PI:
 - Small modifications to adjust to platform
 - led-option added to show Tacx, Shutdown, Cadence, BLE and ANT status. Button can be used to shutdown.
 - manual chapter to build raspberry added
+- installation scripts in directory ./raspberry
 
 Small updates:
 - ANTdongle released when ending FortiusANT ([see issue #203](https://github.com/WouterJD/FortiusANT/issues/203)).
