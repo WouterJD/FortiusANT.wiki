@@ -1,5 +1,4 @@
-# Enjoy the pictures HOW we are training!
-This is where we are training:
+This is where we are training, enjoy the pictures HOW we are training!
 ![image](https://raw.githubusercontent.com/WouterJD/FortiusANT/master/supportfiles/FortiusAntWorld.jpg)
 
 # [@Yegorvin](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-597327274)
