@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 5.3 (under development)
+### Version 6.0 (under development)
 Raspberry PI:
 - Small modifications to adjust to platform; minor button and text-size.
 - led-option added to show Tacx, Shutdown, Cadence, BLE and ANT status. Button can be used to shutdown.
