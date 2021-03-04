@@ -1,8 +1,15 @@
 Where FortiusAnt enables "legacy Tacx" users to connect to modern CTP's (like Zwift, Rouvy, Trainer Road and others) it also triggers great creativity connecting to Raspberry PI. This page credits all this hard work.
 
-[Jens-Peter from Dassow in Germany](https://github.com/WouterJD/FortiusANT/issues/237#issue-800442512)
+# [Jens-Peter from Dassow in Germany](https://github.com/WouterJD/FortiusANT/issues/237#issue-800442512)
 ![20210201_105223](https://user-images.githubusercontent.com/17384735/106447913-559fe380-6482-11eb-923d-66747b703687.jpg)
 
-[Keith Thomson from England	Cambridge](https://github.com/WouterJD/FortiusANT/issues/237#issuecomment-784931417)
+# [Keith Thomson from England	Cambridge](https://github.com/WouterJD/FortiusANT/issues/237#issuecomment-784931417)
 ![108976671-a967ac00-767f-11eb-8449-10a5d4c624be](https://user-images.githubusercontent.com/47486941/109958733-d69f0480-7ce6-11eb-80c8-afbcc6118e83.jpg)
 ![108976667-a8cf1580-767f-11eb-9e8f-a13a81fcf1b3](https://user-images.githubusercontent.com/47486941/109958734-d7379b00-7ce6-11eb-9c18-eac8284d11d7.jpg)
+
+# [Tillmann from Germany Düsseldorf](https://github.com/WouterJD/FortiusANT/issues/192#issuecomment-787080240)
+![IMG_7593(1)](https://user-images.githubusercontent.com/62606555/109390006-5f94f500-790f-11eb-9300-9cc9d9a126bc.JPG)
+![IMG_7594](https://user-images.githubusercontent.com/62606555/109390007-615eb880-790f-11eb-883f-fc3ce7c0bf04.JPG)
+![IMG_7595](https://user-images.githubusercontent.com/62606555/109390009-628fe580-790f-11eb-9867-5b633940630e.JPG)
+![IMG_7596](https://user-images.githubusercontent.com/62606555/109390010-63287c00-790f-11eb-8c59-2f7359ca6805.JPG)
+
