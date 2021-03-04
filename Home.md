@@ -4,6 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 6.1 (under development)
+- Raspi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
+
 ### Version 6.0 (under development)
 Raspberry PI:
 - Small modifications to adjust to platform; minor button and text-size.
