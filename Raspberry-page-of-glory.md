@@ -3,6 +3,7 @@ Where FortiusAnt enables "legacy Tacx" users to connect to modern CTP's (like Zw
 
 # [Jens-Peter from Dassow in Germany](https://github.com/WouterJD/FortiusANT/issues/237#issue-800442512)
 ![20210201_105223](https://user-images.githubusercontent.com/17384735/106447913-559fe380-6482-11eb-923d-66747b703687.jpg)
+Feb 5th, 2021
 
 # [Keith Thomson from England	Cambridge](https://github.com/WouterJD/FortiusANT/issues/237#issuecomment-784931417) [2](https://github.com/WouterJD/FortiusANT/issues/192#issuecomment-787122844)
 ![PXL_20210227_191401553 MP](https://user-images.githubusercontent.com/73789300/109397955-882de680-7931-11eb-8fd8-c7bb56d014cf.jpg)
