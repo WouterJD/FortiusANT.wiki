@@ -7,7 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ### Version 6.1 (under development)
 - Raspi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
 
-### Version 6.0 (under development)
+### Version 6.0 (release for test, March 4th, 2021 - branch Raspberry_Release6)
 Raspberry PI:
 - Small modifications to adjust to platform; minor button and text-size.
 - led-option added to show Tacx, Shutdown, Cadence, BLE and ANT status. Button can be used to shutdown.
