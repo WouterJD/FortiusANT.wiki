@@ -4,10 +4,13 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.1 (wish list)
+### Version 6.x (wish list)
 - Raspberry Pi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
 - Raspberry Pi LEDs and button configurable
 - Raspberry Pi LEDs integrated into GUI
+
+### Version 6.1 (released March 17th, 2021)
+- Vortex: improve HU mode-switch, keep-alive, handle brake errors ([see issue #252](https://github.com/WouterJD/FortiusANT/issues/252)).
 
 ### Version 6.0 (released March 17th, 2021)
 Raspberry PI:
