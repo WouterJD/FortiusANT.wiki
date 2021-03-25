@@ -4,9 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.x (wish list)
+### Version 6.2 (under development)
 - Raspberry Pi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
-- Raspberry Pi LEDs and button configurable
+- Raspberry Pi LEDs and button configurable; pin-layout different when TFT screen used
 - Raspberry Pi LEDs integrated into GUI
 
 ### Version 6.1 (released March 17th, 2021)
