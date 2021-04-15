@@ -8,6 +8,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Raspberry Pi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
 - Raspberry Pi LEDs and button configurable; pin-layout different when TFT screen used
 - Raspberry Pi LEDs integrated into GUI
+- Messages were lost ([see issue #286](https://github.com/WouterJD/FortiusANT/issues/286)).
 
 ### Version 6.1 (released March 17th, 2021)
 - Vortex: improve HU mode-switch, keep-alive, handle brake errors ([see issue #252](https://github.com/WouterJD/FortiusANT/issues/252)).
