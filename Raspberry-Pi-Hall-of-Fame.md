@@ -24,3 +24,6 @@ Feb 28th, 2021
 # [Giuseppe Conte from Milano, Italy](https://github.com/WouterJD/FortiusANT/issues/274#issuecomment-793012544)
 Mar 8th, 2021
 ![IMG_20210308_165602.jpg](https://user-images.githubusercontent.com/64853498/110370147-9ecbf000-804b-11eb-9754-fe03b09d8f7c.jpg)
+
+# [Planet Sammy](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-964409829)
+![jpg](https://user-images.githubusercontent.com/82650904/140980332-c85f2161-d30b-4c39-bbaf-3a4650343f48.jpeg)
