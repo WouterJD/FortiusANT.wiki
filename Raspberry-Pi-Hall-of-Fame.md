@@ -25,5 +25,10 @@ Feb 28th, 2021
 Mar 8th, 2021
 ![IMG_20210308_165602.jpg](https://user-images.githubusercontent.com/64853498/110370147-9ecbf000-804b-11eb-9754-fe03b09d8f7c.jpg)
 
-# [Planet Sammy](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-964409829)
+# [planetSammy](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-964409829)
 ![jpg](https://user-images.githubusercontent.com/82650904/140980332-c85f2161-d30b-4c39-bbaf-3a4650343f48.jpeg)
+
+# [Koen Wouters, Baarle Nassau](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-966086996)
+Here's my setup: A Pi 3b+ with an 3.5" LCD situated below my Zwift monitor.
+![jpg](https://user-images.githubusercontent.com/73691336/141263601-5213e7b5-2a49-4835-b04d-b14f11d5761a.jpg)
+
