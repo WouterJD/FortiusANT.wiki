@@ -5,7 +5,6 @@ Where FortiusAnt enables "legacy Tacx" users to connect to modern CTP's (like Zw
 Feb 5th, 2021
 ![20210201_105223](https://user-images.githubusercontent.com/17384735/106447913-559fe380-6482-11eb-923d-66747b703687.jpg)
 
-
 # [Keith Thomson from England	Cambridge](https://github.com/WouterJD/FortiusANT/issues/237#issuecomment-784931417) [2](https://github.com/WouterJD/FortiusANT/issues/192#issuecomment-787122844)
 Feb 24th, 2021
 ![PXL_20210227_191401553 MP](https://user-images.githubusercontent.com/73789300/109397955-882de680-7931-11eb-8fd8-c7bb56d014cf.jpg)
@@ -26,8 +25,7 @@ Mar 8th, 2021
 ![IMG_20210308_165602.jpg](https://user-images.githubusercontent.com/64853498/110370147-9ecbf000-804b-11eb-9754-fe03b09d8f7c.jpg)
 
 # [johnit-learn](https://github.com/WouterJD/FortiusANT/issues/322#issuecomment-958991555)
-Nov 3rd, 2021
-A big thankyou from my side: I have FortiusAnt working on a Raspberry Pi Zero W and am very happy with the result. I have simply mounted LEDs with built-in resistors and a small switch on a header. My next project might be to move to a Pi Zero 2 W with a small LCD display.
+Nov 3rd, 2021; A big thankyou from my side: I have FortiusAnt working on a Raspberry Pi Zero W and am very happy with the result. I have simply mounted LEDs with built-in resistors and a small switch on a header. My next project might be to move to a Pi Zero 2 W with a small LCD display.
 ![jpg](https://user-images.githubusercontent.com/67143850/140060733-34fd0b41-f78a-4709-b402-058b63a324ac.jpg)
 
 # [planetSammy](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-964409829)
@@ -35,7 +33,6 @@ Nov 9th, 2021
 ![jpg](https://user-images.githubusercontent.com/82650904/140980332-c85f2161-d30b-4c39-bbaf-3a4650343f48.jpeg)
 
 # [Koen Wouters, Baarle Nassau](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-966086996)
-Nov 11th, 2021
-Here's my setup: A Pi 3b+ with an 3.5" LCD situated below my Zwift monitor.
+Nov 11th, 2021; Here's my setup: A Pi 3b+ with an 3.5" LCD situated below my Zwift monitor.
 ![jpg](https://user-images.githubusercontent.com/73691336/141263601-5213e7b5-2a49-4835-b04d-b14f11d5761a.jpg)
 
