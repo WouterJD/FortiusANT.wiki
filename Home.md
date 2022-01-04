@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.3 (under development)
+### Version 6.3 (released January 4th, 2022)
 - Flickering of controls resolved ([see issue #353](https://github.com/WouterJD/FortiusANT/issues/353)).
 - ANT HRM not detected ([see issue #342](https://github.com/WouterJD/FortiusANT/issues/342)).
 - Command line handling of integers improved (zero-value was incorrectly handled) ([see issue #340](https://github.com/WouterJD/FortiusANT/issues/340)).
