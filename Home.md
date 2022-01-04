@@ -4,6 +4,11 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 6.3 (under development)
+- Flickering of controls resolved ([see issue #353](https://github.com/WouterJD/FortiusANT/issues/353)).
+- ANT HRM not detected ([see issue #342](https://github.com/WouterJD/FortiusANT/issues/342)).
+- Command line handling of integers improved (zero-value was incorrectly handled) ([see issue #340](https://github.com/WouterJD/FortiusANT/issues/340)).
+
 ### Version 6.2 (released April 29th, 2021)
 - Raspberry Pi4 setup without monitor - but TFT display ([see issue #237](https://github.com/WouterJD/FortiusANT/issues/237)).
 - Raspberry Pi LEDs and button configurable; pin-layout different when TFT screen used
