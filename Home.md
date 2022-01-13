@@ -4,6 +4,11 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 6.next (under development)
+- Minor manual modifications, see manual.
+- Grade scaling bug, using BLE ([see issue #362](https://github.com/WouterJD/FortiusANT/issues/362)).
+- Crash on raspberry with display and simulation mode ([see issue #361](https://github.com/WouterJD/FortiusANT/issues/361)).
+
 ### Version 6.3 (released January 4th, 2022)
 - Flickering of controls resolved ([see issue #353](https://github.com/WouterJD/FortiusANT/issues/353)).
 - ANT HRM not detected ([see issue #342](https://github.com/WouterJD/FortiusANT/issues/342)).
