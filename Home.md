@@ -6,6 +6,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 ### Version 6.next (under development)
 - Minor manual modifications, see manual.
+- -O st7789b added; Waveshare 1.3 LCD with different pin layout([see issue #363](https://github.com/WouterJD/FortiusANT/issues/363)).
 - Grade scaling bug, using BLE ([see issue #362](https://github.com/WouterJD/FortiusANT/issues/362)).
 - Crash on raspberry with display and simulation mode ([see issue #361](https://github.com/WouterJD/FortiusANT/issues/361)).
 
