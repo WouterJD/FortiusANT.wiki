@@ -1,7 +1,7 @@
 This is where we are training, enjoy the pictures HOW we are training!
 ![image](https://raw.githubusercontent.com/WouterJD/FortiusANT/master/supportfiles/FortiusAntWorld.jpg)
 
-# [@Yegorvin](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-597327274)
+# [@Yegorvin in Tsjernihiv, Ukraine](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-597327274)
 March 10th, 2020
 ![image](https://user-images.githubusercontent.com/59833019/76360314-68b73b80-6325-11ea-8341-9385a9d81db4.png)
 
