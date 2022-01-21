@@ -12,3 +12,7 @@ February 7th, 2021
 # [@planetSammy](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-964409829)
 November 11th, 2021
 ![grafik](https://user-images.githubusercontent.com/82650904/140980172-dc72bf9b-dea4-4e12-860e-6025e8b9819f.jpeg)
+
+# [@bramghent](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-1017902989)
+January 20th, 2022
+![IMG_20220116_173457224](https://user-images.githubusercontent.com/84246617/150417276-720188c6-23c3-4ebf-8d54-7fcfb2cbfd98.jpg)
