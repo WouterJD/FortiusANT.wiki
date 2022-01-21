@@ -16,3 +16,9 @@ November 11th, 2021
 # [@bramghent](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-1017902989)
 January 20th, 2022
 ![IMG_20220116_173457224](https://user-images.githubusercontent.com/84246617/150417276-720188c6-23c3-4ebf-8d54-7fcfb2cbfd98.jpg)
+
+# [@TrevKeer21](https://github.com/WouterJD/FortiusANT/issues/14#issuecomment-1018851073)
+January 21st, 2022
+
+My pain cave setup. PC on the left is the old 32bit Win 7 that TTS4 is installed on. PC on the right is the new Win 10 FortiusANT / Zwift set up
+![Trainer_imagic](https://user-images.githubusercontent.com/65135575/150598518-9b300cee-3c0e-4c56-bf2b-d0f6e57c30f3.jpg)
