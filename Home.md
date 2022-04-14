@@ -4,11 +4,15 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.next (under development)
-- Minor manual modifications, see manual.
-- -O st7789b added; Waveshare 1.3 LCD with different pin layout([see issue #363](https://github.com/WouterJD/FortiusANT/issues/363)).
+### Version 6.4 (to be merged)
+- **Bluetooth using bless library implemented** ([see issue #366](https://github.com/WouterJD/FortiusANT/issues/366)).
+- Raspberry display - update to dejavu fonts ([see issue #379](https://github.com/WouterJD/FortiusANT/issues/379)).
+- v6.3 will not boot with a custom fortiusantsetting.JSON file created with the console  ([see issue #373](https://github.com/WouterJD/FortiusANT/issues/373)).
+- -O st7789b added; Waveshare 1.3 LCD with different pin layout ([see issue #363](https://github.com/WouterJD/FortiusANT/issues/363)).
 - Grade scaling bug, using BLE ([see issue #362](https://github.com/WouterJD/FortiusANT/issues/362)).
 - Crash on raspberry with display and simulation mode ([see issue #361](https://github.com/WouterJD/FortiusANT/issues/361)).
+- Running FortiusAnt on Windows 10 does not work with BLE enabled ([see issue #360](https://github.com/WouterJD/FortiusANT/issues/360)).
+- Minor manual modifications, see manual.
 
 ### Version 6.3 (released January 4th, 2022)
 - Flickering of controls resolved ([see issue #353](https://github.com/WouterJD/FortiusANT/issues/353)).
