@@ -4,7 +4,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.4 (to be merged)
+### Version 6.5 (released August 10th, 2022)
+- With the current bless library, -bb can now be used to work with BLE without using nodejs.
+### Version 6.4
 - **Bluetooth using bless library implemented** ([see issue #366](https://github.com/WouterJD/FortiusANT/issues/366)).
 - Raspberry display - update to dejavu fonts ([see issue #379](https://github.com/WouterJD/FortiusANT/issues/379)).
 - v6.3 will not boot with a custom fortiusantsetting.JSON file created with the console  ([see issue #373](https://github.com/WouterJD/FortiusANT/issues/373)).
