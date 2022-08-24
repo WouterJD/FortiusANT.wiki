@@ -7,7 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ### Version 6.7 (under construction, steering ant-queue)
 - ANT reading-loop improved ([see issue #341](https://github.com/WouterJD/FortiusANT/issues/341)).
 ### Version 6.6 (under construction, steering branch)
-- Steering implemented ([see issue #152](https://github.com/WouterJD/FortiusANT/issues/152)).
+- [Zwift] Steering implemented ([see issue #152](https://github.com/WouterJD/FortiusANT/issues/152)).
 ### Version 6.5 (released August 10th, 2022)
 - With the current bless library, -bb can now be used to work with BLE without using nodejs.
 ### Version 6.4
