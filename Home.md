@@ -7,6 +7,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 ### Version 6.7 (under construction, steering ant-queue)
 - ANT reading-loop improved ([see issue #341](https://github.com/WouterJD/FortiusANT/issues/341)).
 - Some weard issues solved ([see issue #404](https://github.com/WouterJD/FortiusANT/issues/404)).
+- Module 'logfile' has no attribute 'fLogfile' ([see issue #423](https://github.com/WouterJD/FortiusANT/issues/423)).
 ### Version 6.6 (under construction, steering branch)
 - [Zwift] Steering implemented ([see issue #152](https://github.com/WouterJD/FortiusANT/issues/152)).
 ### Version 6.5 (released August 10th, 2022)
