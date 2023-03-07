@@ -4,11 +4,11 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.7 (released march 7th, 2023)
+### Version 6.7 (released March 7th, 2023)
 - ANT reading-loop improved ([see issue #341](https://github.com/WouterJD/FortiusANT/issues/341)).
 - Some weard issues solved ([see issue #404](https://github.com/WouterJD/FortiusANT/issues/404)).
 - Module 'logfile' has no attribute 'fLogfile' ([see issue #423](https://github.com/WouterJD/FortiusANT/issues/423)).
-### Version 6.6 (released march 7th, 2023)
+### Version 6.6 (released March 7th, 2023)
 - [Zwift] Steering implemented ([see issue #152](https://github.com/WouterJD/FortiusANT/issues/152)).
 ### Version 6.5 (released August 10th, 2022)
 - With the current bless library, -bb can now be used to work with BLE without using nodejs.
