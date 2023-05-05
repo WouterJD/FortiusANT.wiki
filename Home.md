@@ -4,7 +4,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
-### Version 6.7 (released May 5th, 2023)
+### Version 6.7 (.exe released May 5th, 2023)
 - Importlib not found ([see issue #422](https://github.com/WouterJD/FortiusANT/issues/422)).
 - ANT reading-loop improved ([see issue #341](https://github.com/WouterJD/FortiusANT/issues/341)).
 - Some weard issues solved ([see issue #404](https://github.com/WouterJD/FortiusANT/issues/404)).
