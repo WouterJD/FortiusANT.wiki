@@ -8,6 +8,9 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 - Vortex trainer not found; interactive settings improved ([see issue #445](https://github.com/WouterJD/FortiusANT/issues/445)).
 - Continuously message "insufficient data"; recovery improved ([see issue #446](https://github.com/WouterJD/FortiusANT/issues/446)).
 
+Issues that are marked with "[Future Development](https://github.com/WouterJD/FortiusANT/issues?q=label%3A%22future+development%22+)" are all closed, so that it does not clutter the issue list. They can be found, searching for that label, using [this link](https://github.com/WouterJD/FortiusANT/issues?q=label%3A%22future+development%22+).
+
+
 
 ### Version 6.7 (.exe released May 5th, 2023)
 - Importlib not found ([see issue #422](https://github.com/WouterJD/FortiusANT/issues/422)).
