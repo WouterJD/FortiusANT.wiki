@@ -4,6 +4,16 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 
 # Functional changes and release notes:
 
+### Version 6.x (under development)
+Miscellaneous improvements ([see issue #381](https://github.com/WouterJD/FortiusANT/issues/381)).
+- Gearbox now working for Genius
+- HRM values from an ANT HRM device now transmitted properly through FE-C (tested with Rouvy)
+- HRM connect/disconnect improved and when no signal for 5 seconds, zero is displayed
+- ANT/Remote button handling improved
+
+Todo:
+- ANT/Remote has four buttons, but 3 are implemented
+
 ### Version 6.8 (.exe released dec 15th, 2023)
 - Vortex trainer not found; interactive settings improved ([see issue #445](https://github.com/WouterJD/FortiusANT/issues/445)).
 - Continuously message "insufficient data"; recovery improved ([see issue #446](https://github.com/WouterJD/FortiusANT/issues/446)).
