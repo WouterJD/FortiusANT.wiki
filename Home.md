@@ -10,7 +10,8 @@ Miscellaneous improvements ([see issue #381](https://github.com/WouterJD/Fortius
 - HRM values from an ANT HRM device now transmitted properly through FE-C (tested with Rouvy)
 - HRM connect/disconnect improved and when no signal for 5 seconds, zero is displayed
 - ANT/Remote button handling improved
-- Gearbox overlay; when you use the gearbox AND FortiusAnt is not on top, a small transparent overlay is displayed with the gearbox data ([see PR #456](https://github.com/WouterJD/FortiusANT/issues/456)).
+
+Gearbox overlay; When you use the virtual gearbox AND FortiusAnt is not on top, a small transparent overlay is displayed with the gearbox data to overlay on a CTP ([see PR #456](https://github.com/WouterJD/FortiusANT/issues/456)).
 
 Todo:
 - ANT/Remote has four buttons, but 3 are implemented
