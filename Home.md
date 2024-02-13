@@ -5,6 +5,10 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 6.x (under development)
+Build executables via GitHub Actions finally merged into the repository ([see pull request #160](https://github.com/WouterJD/FortiusANT/pull/160)).
+- Thanks to @MarcoVeeneman and my appologies for late adoption; I'm curious to see it work in practice.
+- Defined [actions](https://github.com/WouterJD/FortiusANT/actions) still running when writing this wiki-text.
+
 Miscellaneous improvements ([see issue #381](https://github.com/WouterJD/FortiusANT/issues/381)).
 - Gearbox now working for Genius
 - HRM values from an ANT HRM device now transmitted properly through FE-C (tested with Rouvy)
