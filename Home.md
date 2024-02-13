@@ -5,7 +5,7 @@ Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/
 # Functional changes and release notes:
 
 ### Version 6.x (under development)
-Build executables via GitHub Actions finally merged into the repository ([see pull request #160](https://github.com/WouterJD/FortiusANT/pull/160)).
+**Build executables via GitHub Actions** finally merged into the repository ([see pull request #160](https://github.com/WouterJD/FortiusANT/pull/160)).
 - Thanks to @MarcoVeeneman and my appologies for late adoption; I'm curious to see it work in practice.
 - Defined [actions](https://github.com/WouterJD/FortiusANT/actions) still running when writing this wiki-text.
 
