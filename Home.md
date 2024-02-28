@@ -2,6 +2,14 @@
 Please read the [FortiusAnt User manual](https://github.com/WouterJD/FortiusANT/blob/master/doc/FortiusANTUserManual.pdf)
 (version information is in the manual).
 
+# Special files:
+There are some supportfiles outside this repository:
+
+* Pre-packaged drivers for libusb are stored [here](https://github.com/switchabl/t19xx_usb) thanks to @switchabl.
+
+* The cross-platform GUI toolkit for the Python language, special wheels: 
+[are found here to resolve issue #457 ](https://github.com/WouterJD/FortiusANT/issues/457#issuecomment-1967202086) thanks to @decodais.
+
 # Functional changes and release notes:
 
 ### Version 6.x (under development)
