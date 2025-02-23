@@ -1,6 +1,22 @@
 # Enjoy images from creative Tacx users
 Where FortiusAnt enables "legacy Tacx" users to connect to modern CTP's (like Zwift, Rouvy, Trainer Road and others) it also triggers great creativity connecting to Raspberry PI. This page credits all this hard work.
 
+# Arno uit Wiesbaden, Germany
+donderdag 20 februari 2025
+
+Bedankt voor FortiusAnt, ik heb het bijna helemaal aan het werk gekregen (Aleen knop via custom GPIO 5 werkt nog niet om onduidelijke reden).
+
+Ik heb het op een Raspi 4 aan het lopen met een 3.5 Inch LCD schermpje via X Desktop. Heb de resolutie en de desktop zo aangepast dat je alleen nog FortiusAnt ziet. Houdertje voor mijn stuur gemaakt. Kon nog geen Raspi fietshouders vinden op Thingiverse, dus een primeur.
+
+Ik heb er een plaatje bij gedaan voor de Hall of Fame.
+
+Groeten
+Arno uit Wiesbaden
+![20250220_121816](https://github.com/user-attachments/assets/c69ab478-796f-49df-9055-551bec8d65aa)
+
+
+
+
 # [Jens-Peter from Dassow, Germany](https://github.com/WouterJD/FortiusANT/issues/237#issue-800442512)
 Feb 5th, 2021
 ![20210201_105223](https://user-images.githubusercontent.com/17384735/106447913-559fe380-6482-11eb-923d-66747b703687.jpg)
